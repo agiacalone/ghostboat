@@ -115,7 +115,7 @@ Posters are available at your nearest recruitment office. Hang one in the mess.
 
 Recruits begin with lessons of one idea each, in four tracks: civilian, naval, ghost and hunter. The last three ghost lessons teach the career before a first war. Then recruits qualify on challenges rated from Routine to Severe, and fight the war campaign through its three eras. Every lost fight can be replayed from the true positions, so you see what really happened.
 
-The trainer runs in any modern terminal, as large as the room allows. 160 columns by 45 rows is comfortable; a smaller one shows fewer windows. Thirty-five themes are fitted: the house blue-teal, green and amber phosphor, the home computers and terminals you grew up on, and five light ones for a bright room. `T` opens the theme menu.
+The trainer runs in any modern terminal, as large as the room allows. 160 columns by 45 rows is comfortable; a smaller one shows fewer windows. Thirty-seven themes are fitted: the house blue-teal, green and amber phosphor, the home computers and terminals you grew up on, Ember's warm graphite, and six light ones for a bright room. `T` opens the theme menu.
 
 [![The Scenarios page: the challenges by kind of boat, easiest first, each with its rating](screenshots/scenarios.png)](screenshots/scenarios.png)
 
@@ -136,9 +136,13 @@ The trainer runs in any modern terminal, as large as the room allows. 160 column
 
 *Polaris, frost on polar night.*
 
-[![The Via Lactea theme, one of five light ones: a convoy hunt in dark bronze on pale verdigris, the contacts tagged in ochre and the convoy's trace dark on a pale waterfall](screenshots/via-lactea.png)](screenshots/via-lactea.png)
+[![The Via Lactea theme, one of six light ones: a convoy hunt in dark bronze on pale verdigris, the contacts tagged in ochre and the convoy's trace dark on a pale waterfall](screenshots/via-lactea.png)](screenshots/via-lactea.png)
 
-*Via Lactea, one of the five light themes.*
+*Via Lactea, one of the six light themes.*
+
+[![The Greek Fire theme, in the Ember palette: the same convoy hunt in ivory on warm graphite, the contacts tagged in muted gold and the ping in coral](screenshots/greek-fire.png)](screenshots/greek-fire.png)
+
+*Greek Fire, one ember in the ash.*
 
 [![The Breadbin theme, after the C64: the same convoy hunt in pale blue on deep violet](screenshots/breadbin.png)](screenshots/breadbin.png)
 

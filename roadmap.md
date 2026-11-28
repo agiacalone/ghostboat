@@ -45,8 +45,8 @@ Balance for the career, and a clear first hour. The release candidate is with pl
 - The contacts table keeps long ranges whole: `15k`, `306k`, `2.1M`.
 - `brief` shows the briefing and its goals again, mid-exercise.
 - `/` searches the manual, the quick reference and the war diaries, as in `less`.
-- A theme menu on `T`, and six new themes: five light ones and a combat information centre's.
-- Every theme reads better: text at 4.5:1 or more, and the alarms apart under red-green colour blindness.
+- A theme menu on `T`, and eight new themes: five light ones, a combat information centre's, and a dark and a light one in the Ember palette.
+- Every theme reads better: text at 4.5:1 or more, and the alarms apart under red-green colour blindness in all but the Ember pair.
 - A flatter title, in the posters' screen-print inks, and the boat on the posters drawn in profile.
 - Crowded fights run up to several times faster.
 - A war's code plays the same war on Linux, macOS and Windows.

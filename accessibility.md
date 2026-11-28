@@ -39,9 +39,9 @@ Ghost Boat is all text, and text can be read aloud. The aim is a game every capt
 ## Colour and contrast
 
 - **Colour is never meant to be the only sign.** A contact's side is a shape as well as a colour: `○` friendly, `◇` hostile, `□` neutral, `✣` unknown. States are written as words: `PAUSED`, `BARE CONN`. A dead gauge says `NO DATA`. On the plot, a solution's grade is a word on its label (`S1 GOOD`) as well as a colour. Only a refusal is drawn in red.
-- **Contrast.** In all 35 themes, text stands out from its ground by at least 4.5 to 1, and faint text by at least 3 to 1. Tests check the contrast of the alarms, labels and faint text in every theme.
-- **Colour blindness.** In every theme the three alarms, caution, warning and threat, stay apart for captains with red-green colour blindness, and a test holds them there.
-- **Choice.** `T` opens the theme menu: dark themes, five light ones, and the screens of old terminals and home computers. You can write your own theme.
+- **Contrast.** In all 37 themes, text stands out from its ground by at least 4.5 to 1, and faint text by at least 3 to 1. Tests check the contrast of the alarms, labels and faint text in every theme.
+- **Colour blindness.** In every theme but two, the three alarms, caution, warning and threat, stay apart for captains with red-green colour blindness, and a test holds them there. Greek Fire and Star Shell keep the Ember palette's own colours, and with deuteranopia their caution and threat look alike.
+- **Choice.** `T` opens the theme menu: dark themes, six light ones, and the screens of old terminals and home computers. You can write your own theme.
 - **256 colours** are enough, if your terminal has no 24-bit colour.
 
 ## Sound and motion

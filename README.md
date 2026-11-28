@@ -132,19 +132,19 @@ The trainer runs in any modern terminal, as large as the room allows. 160 column
 
 *A lost fight, replayed: true positions, the moments that mattered, and the log.*
 
-[![The Polaris theme: a convoy hunt in frost on polar night, five contacts tagged on the rose and the convoy on the waterfall](screenshots/polaris.png)](screenshots/polaris.png)
+[![The Polaris theme: the wolfpack's datalink up, frost on polar night, four hostile contacts tagged in aurora orange on the rose](screenshots/polaris.png)](screenshots/polaris.png)
 
 *Polaris, frost on polar night.*
 
-[![The Via Lactea theme, one of five light ones: a convoy hunt in dark bronze on pale verdigris, the contacts tagged in ochre and the convoy's trace dark on a pale waterfall](screenshots/via-lactea.png)](screenshots/via-lactea.png)
+[![The Via Lactea theme, one of five light ones: the same wolfpack frame in dark bronze on pale verdigris, four hostile contacts tagged in Tyrian purple and the convoy's trace dark on a pale waterfall](screenshots/via-lactea.png)](screenshots/via-lactea.png)
 
 *Via Lactea, one of the five light themes.*
 
-[![The Breadbin theme, after the C64: the same convoy hunt in pale blue on deep violet](screenshots/breadbin.png)](screenshots/breadbin.png)
+[![The Breadbin theme, after the C64: the same wolfpack frame in pale blue on deep violet, the hostile contacts in orange](screenshots/breadbin.png)](screenshots/breadbin.png)
 
 *Breadbin, for the C64 crowd.*
 
-[![The PF3 theme, after the IBM 3270's green screen: the same convoy hunt in phosphor green on black](screenshots/pf3.png)](screenshots/pf3.png)
+[![The PF3 theme, after the IBM 3270's green screen: the same wolfpack frame in phosphor green on black, the hostile contacts in orange](screenshots/pf3.png)](screenshots/pf3.png)
 
 *PF3, a 3270's green screen.*
 

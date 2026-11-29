@@ -6,7 +6,7 @@ title: The physics
 
 *What the trainer simulates, and why the war in the black is fought the way it is.*
 
-Ghost Boat takes its physics seriously. One thing in it is made up: the warp, which carries ships between the wells. The rest is physics as we know it, with engineering a step ahead of ours: compact fusion drives and better superconductors. Nothing is simplified for the recruit, and the enemy lives under the same laws you do.
+Ghost Boat is hard science fiction with one exception: the warp, which carries ships between the wells. The rest is physics as we know it, with engineering a step ahead of ours: compact fusion drives and better superconductors. Nothing is simplified for the recruit, and the enemy lives under the same laws you do.
 
 This page is the plain version. The [captain's manual](manual.md) has every figure, and its spec sheets print each ship's own.
 

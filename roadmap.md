@@ -54,7 +54,7 @@ Balance for the career, and a clear first hour. The release candidate is with pl
 - Warships may hold a boat down: lying quiet, pressing passes, or feigning a departure. None holds for ever.
 - Nightmare's crews have steady nerves.
 - Range comes from geometry. A fading signal may be a ship going quiet, not a ship leaving.
-- `K` fires a gauss burst into a contact's area with no solution: loud, and a hit is chance.
+- `K` fires a coilgun burst into a contact's area with no solution: loud, and a hit is chance.
 - A new order, protect the mail: sweep the packet's road before she sails.
 - The mail packet keeps a schedule.
 - A fast liner joins the merchants, and freighters carry lesser cargoes. Every cargo has a value.
@@ -90,7 +90,7 @@ What the game already does, from the first play-test release on.
 
 - Newtonian flight in three dimensions, gravity wells and nebulas.
 - Passive detection on four channels, and range from bearings.
-- Torpedoes with the early submarines' flaws, gauss guns, beams, mines, countermeasures and jamming. Worn torpedoes, and practice shots in the lessons.
+- Torpedoes with the early submarines' flaws, coilguns, beams, mines, countermeasures and jamming. Worn torpedoes, and practice shots in the lessons.
 - Enemy captains who know only what their sensors tell them. Every enemy captain is a rolled character, with a sheet to read after the fight.
 - Merchants run at the first sign of trouble. Hunters give up a fruitless search, escorts go back to their traders, and patrols are relieved.
 - The computer ghost hunts merchants. Veteran destroyer captains fight like veterans, and a computer crew loses its nerve as the odds turn.

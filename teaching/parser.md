@@ -202,7 +202,7 @@ Time compression is typed as `x10` or `x3k`: an `x` and a number.
 
 On the patrol chart, `drop in` leaves the chart for the tactical console. In a fight, `drop s1` takes a silent contact off the table. A guard on the first arm looks at the second word (line 1364); every other `drop` takes a contact. `intercept r1` and `intercept s1` are told apart the same way, by the first letter of the second word.
 
-`gauss s1` fires at S1's solution, and `gauss s1 area` fires a burst into S1's area. There the third word decides, and only `area` or nothing may follow the contact (line 1978). Any other third word is refused, so a slip such as `gauss s1 aera` cannot quietly become the aimed burst.
+`coil s1` fires at S1's solution, and `coil s1 area` fires a burst into S1's area. There the third word decides, and only `area` or nothing may follow the contact (line 1978). Any other third word is refused, so a slip such as `coil s1 aera` cannot quietly become the aimed burst.
 
 ### Tube or bearing: `fire 2 s1`, `fire 3 270`, `fire 045 +10`
 

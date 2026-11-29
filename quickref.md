@@ -58,8 +58,8 @@ Any key skips the sign-in. `C` on the title screen (or Options, then Captain and
 | Key | Does |
 |---|---|
 | `f` | Fire at the contact with the best solution, among the shots fire control reads `OK` |
-| `g` | Gauss gun burst (any hull with guns) |
-| `K` | Gauss burst into the chosen contact's area, with no solution: loud, and a hit is chance |
+| `g` | Coilgun burst (any hull with guns) |
+| `K` | Coilgun burst into the chosen contact's area, with no solution: loud, and a hit is chance |
 | `j` | Drop a static buoy: a loud lure for homing torpedoes |
 | `d` | Launch a decoy that sounds like you |
 | `J` | Begin jamming: jam the loudest incoming torpedo |
@@ -147,7 +147,7 @@ Press `Enter` with nothing dialled (or `:`) and type an order. `↑` brings back
 | `check s1` | Fire control's answer for each weapon, without firing |
 | `load 2 mk2h`, `load 2 empty`, `load 2 rack` | Change a tube now: a reload's time, and it is heard |
 | `reload 2 mk1`, `reload 2 same`, `reload 2 empty` | Choose what a tube takes next: silent |
-| `gauss s1 area` | A gauss burst into S1's area, with no solution |
+| `coil s1 area` | A coilgun burst into S1's area, with no solution |
 | `lase s1` | One beam shot at S1 |
 | `lay`, `lay acoustic`, `lay magnetic`, `lay captor` | Lay a mine where you are: the first kind left, or the kind named. The `MINES` line shows what is left |
 | `carrier s1 40m` | A cold carrier: it coasts, then releases two torpedoes |

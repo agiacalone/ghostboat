@@ -12,17 +12,15 @@ Write to [records@ghost-boat.net](mailto:records@ghost-boat.net) with what you d
 
 - The waterfalls do not zoom. Each shows the full circle, 000 to 360, at two seconds a row.
 - The flight deck window only shows the deck. Launches, recalls and sorties are typed orders.
-- In the theme menu (`T`), the chosen theme's name can be hard to read, and in Sol it vanishes: black on a black bar. The next issue fixes it.
 
 ## Training
 
-- In *Civilian 4*, a ping from far off finds nothing, and the step still counts as done without saying why. A hauler's ping reaches far less than she can hear: close to about 300 km and ping again for an echo. The next issue explains it in the lesson.
 - A dud torpedo can still cost you *Naval 2* when you follow its hints.
 
 ## Sensors, fire control and torpedoes
 
 - A contact may not be where its signal suggests. A signal that fades on a steady bearing can be a ship going quiet where she is. The replay's true picture shows where each ship really was.
-- A gauss burst into an area (`K`), fired while your boat moves at about 9 km/s or faster, can be aimed a little off.
+- A coilgun burst into an area (`K`), fired while your boat moves at about 9 km/s or faster, can be aimed a little off.
 
 ## The radio
 

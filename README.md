@@ -154,7 +154,7 @@ The trainer runs in any modern terminal, as large as the room allows. 160 column
 
 ## Report for duty
 
-Ghost Boat is in play-testing. Builds are issued for Linux, macOS and Windows: write to [recruitment@ghost-boat.net](mailto:recruitment@ghost-boat.net) and say which you sail on. Play-testers whose reports help shape the game get a free copy when 1.0 ships. [The road to 1.0](roadmap.md) shows what each release has brought and what comes next.
+Ghost Boat is in play-testing. Builds are issued for Linux, macOS and Windows: write to [recruitment@ghost-boat.net](mailto:recruitment@ghost-boat.net) and say which you sail on. [The road to 1.0](roadmap.md) shows what each release has brought and what comes next.
 
 It runs in any modern terminal of 80 columns by 24 rows or more; 160 by 45 is comfortable. A keyboard is all you need. [Accessibility](accessibility.md) says what works today for captains who play by keyboard alone, with low vision or with colour blindness, and what does not.
 

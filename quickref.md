@@ -242,7 +242,7 @@ Press `Enter` with nothing dialled (or `:`) and type an order. `↑` brings back
 |---|---|
 | `night`, `night transit`, `night patrol`, `night ambush`, `night standing` | Night orders |
 | `call me on ping`, `call me pause on contact`, `call me never on lost` | What reaches you. Torpedoes, hits and the end always do |
-| `call me at 02:00`, `call me battery 30`, `call me waypoint`, `call me off` | Your own calls |
+| `call me at 14:00` (galactic), `call me at t02:00` (tactical), `call me battery 30`, `call me waypoint`, `call me off` | Your own calls |
 | `save`, `save before the attack` | Save the exercise (not in iron mode) |
 
 ### Using the conn

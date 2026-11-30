@@ -6,7 +6,7 @@
 
 **Searching it:** `/` opens a search line at the foot, as in vim and `less`. Type a word and press `Enter`: the reader jumps to the first match from the top of the screen and highlights it, and the foot counts the matches, such as `3 of 12`. `n` goes to the next match and `N` to the one before; both go round from the last to the first, and back. Case does not matter. A search that finds nothing says so at the foot. `Esc` closes the search line; `Esc` again closes the manual. The quick reference and the War diaries reader search the same way.
 
-You command a ship by its instruments. A ghost is called a boat, by tradition, as a submarine is, whatever her size. A ghost boat has no portholes: at a kilometre a second, the dust of space would sandblast the glass in minutes, and a ship worth seeing is hundreds of kilometres off and dark. You will never see a map of where the enemy is. You will see bearings, signal strengths and estimates, and you will decide what they mean. This manual explains every instrument, every control and every rule the trainer uses. The spec sheets near the end come straight from the fleet's own data, so they are always current.
+You command a ship by her instruments. A ghost is called a boat, by tradition, as a submarine is, whatever her size. A ghost boat has no portholes: at a kilometre a second, the dust of space would sandblast the glass in minutes, and a ship worth seeing is hundreds of kilometres off and dark. You will never see a map of where the enemy is. You will see bearings, signal strengths and estimates, and you will decide what they mean. This manual explains every instrument, every control and every rule the trainer uses. The spec sheets near the end come straight from the fleet's own data, so they are always current.
 
 > [!IMPORTANT]
 > **The one rule.** Everything you know about other ships comes from your sensors. Everything they know about you comes from theirs. That goes for the enemy too, at every difficulty. If they found you, you gave yourself away.
@@ -17,7 +17,7 @@ You command a ship by its instruments. A ghost is called a boat, by tradition, a
 
 Okay, green skipper. Here is your boat. Seventy crew who know their jobs better than you know yours, four tubes, and a long way from home.
 
-The job is tonnage. Every ton you sink is a ton the other side doesn't have, and that is how this war gets settled. So stay quiet. Hear them before they hear you. A ghost picks its own fights, and if a fight looks bad, you were never there. When it looks good, sink them, get clear, and come back for more torpedoes. Dead skippers sink nothing.
+The job is tonnage. Every ton you sink is a ton the other side doesn't have, and that is how this war gets settled. So stay quiet. Hear them before they hear you. A ghost picks her own fights, and if a fight looks bad, you were never there. When it looks good, sink them, get clear, and come back for more torpedoes. Dead skippers sink nothing.
 
 Nobody out there is a villain. They have orders too, and somebody like me on their dock, telling them to find you. Who was right is for the politicians.
 
@@ -56,7 +56,7 @@ Sink 'em all, skipper. Then bring my boat back.
 
 ## 1. How the trainer works
 
-You command a ghost: a submarine in space. Nobody out here can see anyone. Every ship knows only what reaches its sensors: the energy other ships give off, and the echoes of its own pings. **Everything you know about the enemy, it gave away. Everything it knows about you, you gave away.**
+You command a ghost: a submarine in space. Nobody out here can see anyone. Every ship knows only what reaches her sensors: the energy other ships give off, and the echoes of her own pings. **Everything you know about the enemy, it gave away. Everything it knows about you, you gave away.**
 
 ![Hunting a convoy. The rose (left) shows which way each contact lies, and once its range is known, how far, how high and whether it is closing: the escort is 278 km off and closing. The waterfall (right) is the raw output of the passive array: the convoy is the bright column. The plot (bottom) shows the solutions.](screenshots/convoy-hunt.png)
 
@@ -78,7 +78,7 @@ flowchart LR
   style X fill:#ffdce0,stroke:#cf222e,color:#1a1a1a
 ```
 
-1. **Listen.** Drift with the drive off. A drifting ship is quiet and its own array is at its best.
+1. **Listen.** Drift with the drive off. A drifting ship is quiet and her own array is at its best.
 2. **Hear.** A contact appears as a bearing: a line on the rose and a streak on the waterfall. A bearing gives direction, never distance.
 3. **Track.** Keep hearing it. Each new bearing goes into the contacts table.
 4. **Solve.** Range comes from geometry. Change course (a *leg change*), and the bearings from your two legs cross. The solution grows from `POOR` to `FAIR` to `GOOD`. See [Range from bearings](#9-range-from-bearings-tma).
@@ -94,19 +94,19 @@ The enemy runs the same loop against you, with the same sensors and the same mat
 | Drift, reactor running | almost nothing | a destroyer hears a drifting ghost at about 230 km |
 | Fly on autopilot (civilian hulls) | navigation radar and electronics radiating all the time it is on, plus its thrusters | every warship's array: switch it off (`C`) before you need to hide |
 | Burn the drive | the loudest thing you do: the drive's plume | a destroyer hears a ghost at full burn at about 23,000 km, a hundred times farther; even a gentle burn carries thousands of km |
-| Ping | everyone hears the ping far beyond the range at which its echo finds anything | every ship for a very long way: it knows exactly where you are |
-| Fire a torpedo | a launch transient, then the torpedo's own drive | a destroyer hears a ghost's launch at about 600 km, louder than the boat even with its reactor up, and the torpedo's small motor at about 250 km; a warship's tubes are far louder; a coasting torpedo is heard at about 20 to 40 km |
+| Ping | everyone hears the ping far beyond the range at which its echo finds anything | every ship for a very long way: she knows exactly where you are |
+| Fire a torpedo | a launch transient, then the torpedo's own drive | a destroyer hears a ghost's launch at about 600 km, louder than the boat even with her reactor up, and the torpedo's small motor at about 250 km; a warship's tubes are far louder; a coasting torpedo is heard at about 20 to 40 km |
 | Transmit (datalink, beam weapon) | an EM signal on your true bearing | every EM receiver in range |
 | Jam | the loudest emission there is, on your true bearing | everyone, from any side; see [Electronic warfare](#14-electronic-warfare-jamming-and-eccm) |
 | Run warm (radiators out, reactor hot) | heat glows in infrared | warships' telescopes; silent running cools you |
-| Come close | your hull's magnetic field: the reactor's coils while it runs, and every hard turn | magnetometers feel a running attack boat at about 14 km and a cold one at about 6 to 7 km, from its steel hull alone; turning hard reaches farther |
+| Come close | your hull's magnetic field: the reactor's coils while it runs, and every hard turn | magnetometers feel a running attack boat at about 14 km and a cold one at about 6 to 7 km, from her steel hull alone; turning hard reaches farther |
 
 The two numbers to remember: **drifting, you are heard at a few hundred km; burning, at tens of thousands.** Most of the job lives between them.
 
 ### What new captains get wrong
 
 > [!IMPORTANT]
-> **"Speed is loud."** It isn't. There is no water in space. A ship coasting at any speed makes only its reactor's hum. The *drive* is loud, and only while it burns. Burn hard, then coast in silence.
+> **"Speed is loud."** It isn't. There is no water in space. A ship coasting at any speed makes only her reactor's hum. The *drive* is loud, and only while it burns. Burn hard, then coast in silence.
 
 > [!IMPORTANT]
 > **"Turning changes where I'm going."** It doesn't. Turning points the nose; only burning changes your course. Watch `HDG` and `CSE` part in the own-ship panel. See [Flying a Newtonian ship](#7-flying-a-newtonian-ship).
@@ -180,7 +180,7 @@ Three **dynamic windows** open over the main window by themselves, then close:
 | `GST 3127.214 06:41:09` | Galactic Standard Time: year, day of the year, time of day. The galaxy's one clock. Each engagement starts on its own date, drawn inside its era in the campaign and anywhere in the war in free play; it never stops in iron mode. |
 | `T+00:02:09` | Mission time, with days (`T+2d 04:10:00`) past the first. |
 | `T2 ⏱00:42` / `T2 +00:03` / `T2 past 00:20` | A torpedo clock for each of yours running, as WWII boats timed every run with a stopwatch: time to impact while fire control has a solution, else time since launch. Amber `past` means the meeting time has gone by with the torpedo still running: it has probably missed. |
-| `COND` | The boat's condition, shown by its lighting (as in *Das Boot*): **RED** combat (a torpedo in the black, yours or theirs, or a master warning; you can set another condition over it with `condition`, and it holds until something new goes wrong; once the alarm is over your setting stays), **BLUE** silent running (`silent` and `ultra` set it over a WHITE or YELLOW you set by hand, though not over RED, and `normal` hands it back to the boat), **YELLOW** caution, raised by the first ping heard or a new vessel that is unidentified or hostile, and held until you stand it down, **WHITE** all clear. Your own group is friendly, and so is a ship broadcasting its transponder unless intelligence says otherwise; neither raises YELLOW. Set the condition yourself with `condition red`, `blue`, `yellow` or `white` (which also stands down a raised YELLOW), and hand it back with `condition auto`. A torpedo turns the boat RED whatever you set. Damage, heat and bad air have their own warnings. With effects on, the console's text and lines take on the light. The condition is also your crew's stance, and it has real effects: **WHITE** answers slower than normal (a quarter again), **YELLOW** is normal, **BLUE** and **RED** answer faster (15% and 25%). Anything but WHITE tires the crew (YELLOW over a day, BLUE in half that, RED in eight hours), and only WHITE rests them (six hours from spent to fresh), so stand down between fights. You may order RED at any time, ahead of an alarm, and pay for it in fatigue. Computer-flown ships follow the same rules by what they have heard: a captain on patrol is at WHITE and slow to answer, one hunting is at YELLOW, one attacking is at RED, and a silent-running one searching with its reactor cold is at BLUE. |
+| `COND` | The boat's condition, shown by her lighting (as in *Das Boot*): **RED** combat (a torpedo in the black, yours or theirs, or a master warning; you can set another condition over it with `condition`, and it holds until something new goes wrong; once the alarm is over your setting stays), **BLUE** silent running (`silent` and `ultra` set it over a WHITE or YELLOW you set by hand, though not over RED, and `normal` hands it back to the boat), **YELLOW** caution, raised by the first ping heard or a new vessel that is unidentified or hostile, and held until you stand it down, **WHITE** all clear. Your own group is friendly, and so is a ship broadcasting her transponder unless intelligence says otherwise; neither raises YELLOW. Set the condition yourself with `condition red`, `blue`, `yellow` or `white` (which also stands down a raised YELLOW), and hand it back with `condition auto`. A torpedo turns the boat RED whatever you set. Damage, heat and bad air have their own warnings. With effects on, the console's text and lines take on the light. The condition is also your crew's stance, and it has real effects: **WHITE** answers slower than normal (a quarter again), **YELLOW** is normal, **BLUE** and **RED** answer faster (15% and 25%). Anything but WHITE tires the crew (YELLOW over a day, BLUE in half that, RED in eight hours), and only WHITE rests them (six hours from spent to fresh), so stand down between fights. You may order RED at any time, ahead of an alarm, and pay for it in fatigue. Computer-flown ships follow the same rules by what they have heard: a captain on patrol is at WHITE and slow to answer, one hunting is at YELLOW, one attacking is at RED, and a silent-running one searching with the reactor cold is at BLUE. |
 | `SHIELD` | The navigational shield is up (`H`). It shows on EF and magnetics. |
 | `DRIFT` | Nothing is firing. You are as quiet as your ship can be. |
 | `BURN` | The main drive is running. You are loud, and partly deaf. |
@@ -227,7 +227,8 @@ The galactic centre is a fixed direction, but where an engagement lies against i
 The waterfall has the same two settings (`o` with the others, or `waterfall relative` / `waterfall true` on their own); see [Passive waterfall](#passive-waterfall). The contacts table can show relative bearings too (`o` with the others, or `contacts relative` / `contacts true`). Each window keeps its own setting, so one waterfall can be true and another relative. Console setups save them.
 
 - **Solid line from the centre:** your heading, where the nose points, with its number at the tip (`045°`).
-- **Your own torpedoes** have their own lines, in the threat colour, tagged with tube, time to impact and range (`T1 02:32 ~180 km`). They come from fire control, not your sensors: `~` marks dead reckoning from the launch, and a torpedo on a guidance link shows where it really is. Everything else on the rose is what your sensors hold.
+- **Your own torpedoes** have their own lines, in the threat colour, tagged with tube, time to impact and range (`T1 02:32 ~180 km`). They come from fire control, not your sensors: `~` marks dead reckoning from the launch, and a torpedo on a guidance link shows where it really is.
+- **Your countermeasures** have lines too, in your own colour: a noisemaker buoy `○B1`, a decoy `◎D1`, with the seconds each has left and its range (`○B1 42s 3.1 km`). They are loud and you put them there, so each has a dot at its range. Like your torpedoes, they are drawn from what you know; everything else on the rose is what your sensors hold.
 - **Dotted line, in its own colour (lime in the default theme):** your velocity, where you are actually going. Its length shows your speed, and its tag gives your course and speed (`012° 0.60 km/s`). Under the centre, `z +0 km` is your own height in the fleet's frame. When it parts from the heading line, you are sliding.
 - **Short amber tick outside the ring:** the heading you have ordered, with its number, while the helm is still turning.
 - **Lines toward the ring, labelled `S1`, `S2`…:** contacts, drawn at their last bearing. They all stop at the ring, because the passive array gives no range. Each line carries a tag: the ID, bearing and elevation (`S1 321° +04°`). Once you know the range, from a `FAIR` or `GOOD` solution or a ping echo in the last minute, the tag adds it with its error, how far above (`↑`) or below (`↓`) you it is, and whether it is closing or opening and how fast in km/s: `S1 321° +04° 550 km ±53 ↑38 km closing 0.40`. Ranges are straight lines in 3-D. Without a solution, a held contact's tag says `louder` or `fainter` when its signal has changed over the last half minute. A small rose shows only the ID and range. When many contacts lie in one direction, their tags spread out along their lines and step up or down a row, so none covers another; the most urgent (torpedoes, then anything closing, then `GOOD` solutions, then the nearest) keep their full tags, and the rest shorten to ID and range, or the bare ID. The contacts table always has every number. Held contacts pulse; lost ones are faint.
@@ -267,7 +268,7 @@ Every display marks a contact the way a military plot does, after the MIL-STD-25
 
 | Symbol | Affiliation | Colour |
 |---|---|---|
-| `○` circle | **Friendly**: our own group, or a ship broadcasting its transponder that intelligence hasn't marked otherwise | own-ship colour |
+| `○` circle | **Friendly**: our own group, or a ship broadcasting her transponder that intelligence hasn't marked otherwise | own-ship colour |
 | `◇` diamond | **Hostile**: noted hostile by intelligence, or an enemy merchant whose beacon names her side | red |
 | `□` square | **Neutral** | value colour |
 | `✣` quatrefoil | **Unknown**: everything else, until proven otherwise | amber |
@@ -301,7 +302,7 @@ The **nav plot** can go in any window (see [Windows](#windows)); `n` steps a nav
 - **Labels** step aside when they would cover one another; the most urgent (torpedoes, then held contacts, then the nearest) keep their full text.
 - **Your torpedoes** are `•` in the threat colour (orange in the default theme) with their tube and time to impact (`T1 02:32`), and a dotted line to the `×` where fire control expects them to meet the target. A practice shot drifting by her beacon after her run reads `T1 adrift`, with no line (see [Practice shots](#practice-shots)). Your coilgun slugs are grey dots. Enemy torpedoes are red contacts, with red lines of bearing.
 
-![The 3-D view in Hunter-Killer, turned to put north on the right and tilted 35°. One attack boat sits above your level and one below, each on its drop line; your group's destroyers sit on the rings at your level.](screenshots/three-d-view.png)
+![The 3-D view in Hunter-Killer, turned to put north on the right and tilted 35°. One attack boat sits above your level and one below, each on her drop line; your group's destroyers sit on the rings at your level.](screenshots/three-d-view.png)
 
 - **A thick amber band on a bearing** is a range band: the near and far limits on a contact you hold on a bearing alone, tagged `?200-900`. See [The range band](#the-range-band).
 - **`⊗ launch 12m`** is a loud mark, with its ring. See [Loud marks](#loud-marks).
@@ -359,7 +360,7 @@ A submarine's navigator worked the chart with parallel rules, dividers and a pro
 
 **A chain of legs** sums its distance and time (`total 3566 km 1h58`), as dividers walk off a route. At each joint the ruler reads the turn from one leg to the next (`87° stbd`), for planning a dogleg round a moon, a belt or a field.
 
-**Its ends hold fast.** An end laid on your boat follows the boat. An end on a contact follows the boat's estimate of it, its solution or its last fix, and never the ship itself: with no estimate, that leg is not drawn until you have one again. An end on a body or a pencil note stays on it. Any other end is a point on the map, and stays there while the plot moves.
+**Its ends hold fast.** An end laid on your boat follows the boat. An end on a contact follows the boat's estimate of it, its solution or its last fix, and never the ship herself: with no estimate, that leg is not drawn until you have one again. An end on a body or a pencil note stays on it. Any other end is a point on the map, and stays there while the plot moves.
 
 **Lines of position.** `lop 045` lays a line on 045° from where you are. `lop 045 10m` lays it from where you were 10 minutes ago, from your own track (it goes back two hours). `lop s1` lays one along S1's latest bearing, from where you were when you heard it; `lop s1 10m` takes its bearing from 10 minutes ago. Two lines cross at a **fix**, marked `✕ FIX` with its bearing and distance from you. Two bearings on a body from two of your positions fix it. Two bearings on a contact from two positions fix it only if it has not moved between them, as in TMA.
 
@@ -403,17 +404,17 @@ The output of your passive array, the newest second at the top, older seconds sc
 
 ### Sensor waterfalls
 
-![The sensors station (F3) on an attack boat. The passive array fills the main window: a target's trace stands far above the dotted threshold line. The infrared waterfall beside it shows the same target by its heat.](screenshots/sensors-station.png)
+![The sensors station (F3) on an attack boat. The passive array fills the main window: a target's trace stands far above the dotted threshold line. The infrared waterfall beside it shows the same target by her heat.](screenshots/sensors-station.png)
 
 **Real heat.** On engagements built on real physics (so far the *Thermal Range*), infrared is in real units. Your hull radiates whatever heat flows out of the heat sink, so an emptier sink means a colder, dimmer hull; engineering shows it as `hull 191 K (-82 °C) radiating 91 kW`. Radiators shed far more, but they are panels along your sides: from ahead, astern, above or below they are edge-on and hidden, so point your bow at the hunter. A burning drive's plume is seen across a system. A telescope's bearings are extraordinarily precise, thousandths of a degree.
 
-**Real EF.** On the same engagements, the passive array is an **EF array**: it hears radio, in watts. A burning drive's plasma is about 500 W on a warship, the reactor about a watt, a boat on its battery milliwatts, a datalink a kilowatt. Your own vessel is the loudest thing your array hears: light the drive and you go deaf, and the arc astern is deaf. Ion clouds add static; dust doesn't block radio. In the contacts table the array's letter is `F`, and engineering shows your EF in watts (`EF 30 mW`). Each sensor's waterfall has its own colour: infrared warm, EM cyan, magnetic violet.
+**Real EF.** On the same engagements, the passive array is an **EF array**: it hears radio, in watts. A burning drive's plasma is about 500 W on a warship, the reactor about a watt, a boat on her battery milliwatts, a datalink a kilowatt. Your own vessel is the loudest thing your array hears: light the drive and you go deaf, and the arc astern is deaf. Ion clouds add static; dust doesn't block radio. In the contacts table the array's letter is `F`, and engineering shows your EF in watts (`EF 30 mW`). Each sensor's waterfall has its own colour: infrared warm, EM cyan, magnetic violet.
 
-**Why nobody looks.** There is no lookout and no camera. Hulls are painted a non-reflective black, so a hull reflects almost no starlight, and what it does reflect is lost among every rock and grain of dust doing the same. A glint could be anything at any range, and light is the easiest thing to fake. So a ship is found by what it cannot help giving off: its heat, its EF and its magnetism. The telescopes see heat, not light.
+**Why nobody looks.** There is no lookout and no camera. Hulls are painted a non-reflective black, so a hull reflects almost no starlight, and what it does reflect is lost among every rock and grain of dust doing the same. A glint could be anything at any range, and light is the easiest thing to fake. So a ship is found by what she cannot help giving off: her heat, her EF and her magnetism. The telescopes see heat, not light.
 
-**Magnetism.** Every engagement uses real magnetism. Warships carry magnetometers that feel a ship's magnetic field (shown in magenta), and civilian hulls carry crude ones. A ship's field comes from its reactor's coils and its steel hull: with the reactor running, a destroyer feels an attack boat at about 14 km; with it shut down, the coils' field all but goes, the hull's own field stays, and the destroyer must come within about 6 to 7 km. A navigational shield adds its own coils, and every hard turn or pitch adds up to as much again. It is the point-blank channel, and silence does not hide you from it.
+**Magnetism.** Every engagement uses real magnetism. Warships carry magnetometers that feel a ship's magnetic field (shown in magenta), and civilian hulls carry crude ones. A ship's field comes from her reactor's coils and her steel hull: with the reactor running, a destroyer feels an attack boat at about 14 km; with it shut down, the coils' field all but goes, the hull's own field stays, and the destroyer must come within about 6 to 7 km. A navigational shield adds its own coils, and every hard turn or pitch adds up to as much again. It is the point-blank channel, and silence does not hide you from it.
 
-**Searching the sky.** A telescope sees far only where it is pointed. It points at what you already hold: the few contacts most recently heard on any channel (yours, or shared by the group), and any sector it has been set to watch. The rest of the sky is covered by a wide survey a tenth as far. So being heard, on any channel, brings the telescope onto you; and a ship nobody is looking for can pass where it would be seen easily. The survey window shows what your telescope is on.
+**Searching the sky.** A telescope sees far only where it is pointed. It points at what you already hold: the few contacts most recently heard on any channel (yours, or shared by the group), and any sector it has been set to watch. The rest of the sky is covered by a wide survey a tenth as far. So being heard, on any channel, brings the telescope onto you; and a ship nobody is looking for can pass where she would be seen easily. The survey window shows what your telescope is on.
 
 **Hiding in front of something bigger.** A moon or planet between you and a hunter blocks everything. A planet *behind* you, as the hunter sees it, hides you too: its warm disk drowns the few watts of a hull. A magnetised planet's field drowns magnetometers near it. Burning gives you away regardless.
 
@@ -434,7 +435,7 @@ Career fights follow the same rules. A patrol fights in a war zone throughout, w
 
 **A call gives you away, by its bearing.** While you transmit, the `EF` gauge reads `TX`, and any ESM set in range hears you on your true bearing, as it hears a datalink. It learns where you are only as it would from any other bearing, by working it up. A call's words carry far (about 10,000 km in clear space), but an enemy's ESM takes a bearing on it only much closer (about 3,000 km for a destroyer). Under radio silence you cannot transmit at all. The set is half duplex, like a ship's radio: while a call comes in the gauge reads `RX`, and a call that arrives while you are transmitting is lost (`Doubled ... Say again?`).
 
-**Collisions.** Hitting a moon destroys you. Hitting another hull costs each ship by its mass: the lighter one takes the worse of it, in the ratio of their masses, so a ghost that touches a freighter comes off far the worse. Damage rises with the square of the closing speed. A ghost is wrecked by a closing speed around 100 m/s against a heavy hull, and at a km/s or more both ships are gone. The hits knock systems as a weapon's do. A hull that survives a crash may still tear: a breach in a pressure hull can run along the frames until the ship snaps in two. Any real crash carries at least a one-in-four chance of that, rising to certain at about a 38% loss of hull, so ramming is a last resort. It also earns nothing: a hull lost in a crash counts as neither sunk nor tonnage, and computer captains burn clear of any hull their solutions show coming close. The helm looks ahead. It calls a charted body on your present course 30 minutes and 5 minutes out (`HELM  Collision course: Mere in about 28 min, at 1.0 km/s.`), and a contact whose solution passes within 5 km of you. Each call drops time compression to x1. A call on a contact is only as good as your solution, and a ship you haven't worked out gets no call. A burn in progress isn't counted: the helm calls the course as it stands.
+**Collisions.** Hitting a moon destroys you. Hitting another hull costs each ship by her mass: the lighter one takes the worse of it, in the ratio of their masses, so a ghost that touches a freighter comes off far the worse. Damage rises with the square of the closing speed. A ghost is wrecked by a closing speed around 100 m/s against a heavy hull, and at a km/s or more both ships are gone. The hits knock systems as a weapon's do. A hull that survives a crash may still tear: a breach in a pressure hull can run along the frames until the ship snaps in two. Any real crash carries at least a one-in-four chance of that, rising to certain at about a 38% loss of hull, so ramming is a last resort. It also earns nothing: a hull lost in a crash counts as neither sunk nor tonnage, and computer captains burn clear of any hull their solutions show coming close. The helm looks ahead. It calls a charted body on your present course 30 minutes and 5 minutes out (`HELM  Collision course: Mere in about 28 min, at 1.0 km/s.`), and a contact whose solution passes within 5 km of you. Each call drops time compression to x1. A call on a contact is only as good as your solution, and a ship you haven't worked out gets no call. A burn in progress isn't counted: the helm calls the course as it stands.
 
 **Weapon arcs.** Every torpedo tube fires in a cone. An attack boat's tubes are fixed, three in the bow and one in the stern, each 30° either side of its axis, and heading and pitch both count. A destroyer or cruiser has trainable mounts on each side, 120° either way, and a raider or hunter faces forward. The `TUBES` line marks each tube `B`, `S`, `P` or `R`. Fire control picks the ready tube that bears best. You may fire outside the arc, as a WWII gyro angle allowed: the torpedo turns at 1° a second before its motor lights, so each degree costs a second of time and of burn, and the launch is 6 dB louder. At long range that can put the target out of reach, so aim the boat when you have time. Close in, a snap shot off the arc often beats a two-minute turn. `bear s1` turns the boat to bring the nearest tube on, which may be the lone stern tube, so use `steer s1` when a salvo wants the bow. Computer captains keep to the same arcs: they swing up to two minutes, then fire off the arc anyway.
 
@@ -456,10 +457,10 @@ Career fights follow the same rules. A patrol fights in a war zone throughout, w
 
 What you get depends on the ship.
 
-- **A civilian ship** has one display, **SENSORS · FUSED**: everything its sensors pick up, emissions and transmissions alike, in one waterfall. Its sensors are less sensitive, and it can't tell you which sensor heard what.
-- **A warship** has a separate, more sensitive waterfall for each sensor it carries, each in its own window:
+- **A civilian ship** has one display, **SENSORS · FUSED**: everything her sensors pick up, emissions and transmissions alike, in one waterfall. Its sensors are less sensitive, and it can't tell you which sensor heard what.
+- **A warship** has a separate, more sensitive waterfall for each sensor she carries, each in its own window:
   - **PASSIVE:** the passive array, as above.
-  - **INFRARED:** heat. Sharp bearings (about 1°). A boat glows when its radiators are out or its drive burns.
+  - **INFRARED:** heat. Sharp bearings (about 1°). A boat glows when her radiators are out or her drive burns.
   - **EM INTERCEPT:** transmissions: a group's datalink, and the flash of guns and beams. Silent ships show nothing.
   - **MAGNETIC:** the magnetometer: hulls, powered or not, mines included. Broad, blurry bearings, and only at very short range.
 
@@ -487,7 +488,7 @@ The comms station's window: who can hear us, and who we are talking to. Its top 
 - **XPDR:** your beacon, as a transponder. The four-digit code is your hull's own and never changes. The switch reads **STBY** while the beacon is off, and **ALT** while it broadcasts your name and position, as an aircraft's transponder adds its altitude (**ON** where beacons give a name and no position). A warship carries none.
 - **SIG:** the last call your set took, as a signal meter: one bar for each 5 dB it came in over your receiver's floor, with its channel and how long ago.
 - **AIR:** how long you have transmitted this watch, by any means: calls, the datalink, a linked torpedo's guidance. It is what an enemy's ESM could have heard of you. Watches turn every four hours on the galactic clock (00, 04, 08, 12, 16 and 20).
-- **The group:** each ship with its class, bearing and range, from the datalink.
+- **The group:** each ship with her class, bearing and range, from the datalink.
 - **TRAFFIC:** the calls your set took or sent, each tagged with its channel; your orders; and every report about the group or the link. The newest is at the bottom.
 
 A small window keeps the rows that matter most: COM 1 first, then the beacon (if you carry one), the link, the signal and the air time.
@@ -531,7 +532,7 @@ The science station's window: how each thing gives itself away.
 
 ### Status (your vessel)
 
-**Naming your vessel.** The title screen draws a name for your vessel from its class's naming tradition: the attack boat after night birds, haulers after small birds, freighters after virtues and trades, tankers after rivers, destroyers after hawks and resolve. Press `r` for another, or `n` to type your own (Enter keeps it, Esc cancels). Choosing a different engagement draws a fresh name. An engagement that names its own vessel offers neither. A career lesson names the boat and sets the war itself, so its entry shows no name and none of the launch settings (difficulty, load, iron, conn, boat, war).
+**Naming your vessel.** The title screen draws a name for your vessel from her class's naming tradition: the attack boat after night birds, haulers after small birds, freighters after virtues and trades, tankers after rivers, destroyers after hawks and resolve. Press `r` for another, or `n` to type your own (Enter keeps it, Esc cancels). Choosing a different engagement draws a fresh name. An engagement that names its own vessel offers neither. A career lesson names the boat and sets the war itself, so its entry shows no name and none of the launch settings (difficulty, load, iron, conn, boat, war).
 
 The window titled with your vessel's own name (`NIGHTJAR`, `MUDLARK`).
 
@@ -651,13 +652,14 @@ Lower alarms save real time, and they delay your answer to a new contact. That i
 | Order | Calls you |
 |---|---|
 | `call me battery 30` | When the battery falls under 30% (again once it has recovered 5%) |
-| `call me at 02:00` | At that time on the `T+` clock |
+| `call me at 14:00`, `call me at g14:00` | When the galactic clock (`GST` on the header) next reads that time of day |
+| `call me at t02:00` | At that time on the tactical clock (`T+` on the header). `t0200` and `t+02:00` work too |
 | `call me waypoint`, `call me waypoint 20000` | Within 5,000 km, or the distance you give, of a charted waypoint |
 | `call me off` | Drops all three (`0` on the page) |
 
 ### Standing orders
 
-Standing orders say what the crew does before you can answer. Press `S`, choose it from the menu, or give the order `standing`. Every row starts on `hold`, and a boat on `hold` does nothing by itself. If you never open this page, nothing changes.
+Standing orders say what the crew does before you can answer. Press `S`, choose it from the menu, or give the order `standing`. Every row starts on `hold`, and a boat on `hold` does nothing by herself. If you never open this page, nothing changes.
 
 | Row | Choices | What you trade |
 |---|---|---|
@@ -751,9 +753,9 @@ Each breach of the rules of war takes 10 off your credit, which never falls belo
 The **Fleet Tactical Trainer** opens on its main menu when you power up the console, after the sign-in. `↑`/`↓` (or `k`/`j`) choose an item, `Enter` opens it, `Esc` or `q` comes back from any page to the menu, `?` opens this manual, and `q` on the menu quits. The menu holds, in order:
 
 - **New Game:** a career: one captain, one boat and one war, in patrols from base. `Enter` opens the commission, which shows the captain, the first boat, the war's code and its first year, and the iron mode. `i` steps the iron mode, `Enter` commissions and `Esc` goes back. Each captain has one career at a time: while one is in progress, New Game does not start another and says so. Retiring at base ends it. Continue opens it when it is your newest save still in play; otherwise **Saved Exercises** does. A saved career always opens under the captain it belongs to. With nobody signed in, only a career kept under no captain's name is listed, so another captain's career neither stops New Game nor opens with Continue. Outside iron mode the career is saved on sailing, at each drop into a fight and each return from one, every 5 minutes in a fight, on coming home and on leaving; in iron mode it has one save, written on leaving and used up by continuing. A career that ends goes to the records once its ending is saved; if the game stops between the two, the title puts it there the next time it opens. Continue opens a career where it was left: at base, on the patrol chart or mid-fight. In the black the career runs on the patrol chart: see [The career](#22-the-career).
-  - **The base** shows command's orders, or the two it offers, with the date it issued them, and anyone who comes aboard for them; the boat as fitted out with its fuel, food and crew; the record: patrols sailed and passed, tonnage, rank, standing and time in service; the crew's news since the boat came in; and as much of command's briefing as fits. Its orders are **Sail**, which fits out the boat and puts out into the black on those orders; **Briefing**, the briefing in full; **War diary**, the war so far (see [The war diary](#the-war-diary)); **Crew**, the crew screen; **Shore leave**; and **Retire**, which asks first (`y` retires) and then ends the career with its record banked. While command offers two orders, **Order 1** and **Order 2** keep one, and the boat cannot sail until one is kept. While command has taken the exec, or offers a newer boat, the base also lists the choices that answer it (see [The crew](#the-crew)), and the boat cannot sail until a new exec is chosen; a refusal to sail says why. `↑`/`↓` choose an order, `Enter` gives it, `:` opens a conn line for the typed orders at base (see [Orders and the briefing](#orders-and-the-briefing)), where `↑` brings back earlier orders, those typed on the chart too, and `q` saves and goes back to the title. `Esc` never leaves the base. With the mouse on, a click on an order gives it, a click on a key at the foot presses it, and the wheel moves. The orders are drawn once a visit, so leaving and coming back does not change them.
+  - **The base** shows command's orders, or the two it offers, with the date it issued them, and anyone who comes aboard for them; the boat as fitted out with her fuel, food and crew; the record: patrols sailed and passed, tonnage, rank, standing and time in service; the crew's news since the boat came in; and as much of command's briefing as fits. Its orders are **Sail**, which fits out the boat and puts out into the black on those orders; **Briefing**, the briefing in full; **War diary**, the war so far (see [The war diary](#the-war-diary)); **Crew**, the crew screen; **Shore leave**; and **Retire**, which asks first (`y` retires) and then ends the career with its record banked. While command offers two orders, **Order 1** and **Order 2** keep one, and the boat cannot sail until one is kept. While command has taken the exec, or offers a newer boat, the base also lists the choices that answer it (see [The crew](#the-crew)), and the boat cannot sail until a new exec is chosen; a refusal to sail says why. `↑`/`↓` choose an order, `Enter` gives it, `:` opens a conn line for the typed orders at base (see [Orders and the briefing](#orders-and-the-briefing)), where `↑` brings back earlier orders, those typed on the chart too, and `q` saves and goes back to the title. `Esc` never leaves the base. With the mouse on, a click on an order gives it, a click on a key at the foot presses it, and the wheel moves. The orders are drawn once a visit, so leaving and coming back does not change them.
   - **The briefing** is command's word at base, dated: the orders, the news with each item's age when it reached base, the mess's talk, the crew's mail, and the chart overlays handed over, each with its source and date. It reads as the manual does: `↑`/`↓` scroll it, `PgUp`/`PgDn` or `Space` page it, and `Home`/`End` go to its ends. `q`, `Enter` or `Esc` goes back to base.
-  - **The patrol report** follows each patrol home, dated the day the boat came in: the order and command's verdict on it, command's verdict on the patrol with its reason, whether the boat reached its place and how long it kept station, what it sank and what command learned each ship carried, what any search found, who came home aboard, any reason it left station early, news that settled an earlier mission, the tonnage banked, the change in standing and rank, and what became of the crew. `↑`/`↓` scroll it, `PgUp`/`PgDn` or `Space` page it, and `Home`/`End` go to its ends. `Enter`, `Esc` or `q` goes back to base.
+  - **The patrol report** follows each patrol home, dated the day the boat came in: the order and command's verdict on it, command's verdict on the patrol with its reason, whether the boat reached her place and how long she kept station, what she sank and what command learned each ship carried, what any search found, who came home aboard, any reason she left station early, news that settled an earlier mission, the tonnage banked, the change in standing and rank, and what became of the crew. `↑`/`↓` scroll it, `PgUp`/`PgDn` or `Space` page it, and `Home`/`End` go to its ends. `Enter`, `Esc` or `q` goes back to base.
   - **The record** comes up when a career ends: how it ended, the figures, each patrol's order and command's verdict on it, every boat the captain commanded with her history, and everyone who served. `↑`/`↓` scroll it, and `q` goes back to the title.
   - A career that ends (lost, relieved, retired or at the war's end) is written once to `careers.tsv` beside the records, and its war diary to the `diaries` folder. Then its save is removed, in iron mode or not: a finished war keeps its record and its diary, not a save to continue.
 - **Continue:** your newest saved exercise that is still in play, paused where you left off. A finished game, such as the snapshot `s` keeps at the end, is skipped; it stays on the saves and replays page. Continue is listed only when there is a game to continue. Its details show beside it; `x` opens the saves and replays page at its delete question (below).
@@ -796,7 +798,7 @@ The misconception to drop: the bare conn is not a harder sim. The ships, sensors
 - **Without iron mode** an exercise keeps several saves: an autosave for each engagement, written as it starts, every 5 minutes and when you leave, and any number you name yourself with `save` or `save before the attack` on the conn. Each captain keeps the five newest autosaves; an older one goes when a sixth is written. Saves you name are never removed.
 - **In iron mode** there is one save, written only when you leave. There is no autosave and no `save` order, and continuing from the save uses it up. An exercise keeps the iron mode it was started in.
 
-**Choosing ships.** Some engagements, such as *Duel*, let you pick your ship, the opponent's ship and its captain. On the setup page, `↑`/`↓` move between the choices, `←`/`→` change one, `Enter` begins and `Esc` goes back. Under each ship is a one-line summary: acceleration, EF drifting and burning, how quiet its array is ("ears", lower is better), whether it pings, and its tubes.
+**Choosing ships.** Some engagements, such as *Duel*, let you pick your ship, the opponent's ship and her captain. On the setup page, `↑`/`↓` move between the choices, `←`/`→` change one, `Enter` begins and `Esc` goes back. Under each ship is a one-line summary: acceleration, EF drifting and burning, how quiet her array is ("ears", lower is better), whether she pings, and her tubes.
 
 **Themes** live in `data/themes.ron`. Thirty-seven come with the trainer, in four groups, and the Options page shows each theme's group beside its name. First comes the house colour, Deep Signal, the default. Then the fleet's own looks: Polaris, the cool Nord palette on a darker ground; Graveyard Watch, the Dracula palette on a darker ground; Cold Steel, gunmetal and frost for a flight deck; Imperial Bridge, grey deck plate with red and green panel lights; Boldly Go, orange and lilac panels on black; So Say We All, a combat information centre in gunmetal and warm low light; Letter of Marque, a sea chart in tar and gold, which comes up by itself when a privateer with no theme of their own signs in; Full Dress, the Pride flag's colours, after the rainbow of signal flags a ship strings bow to stern on a day of celebration; Yamamoto, deep indigo with soft blue text and pastel signals; Solarpunk, the Solarized palette; Red Light, the red lighting of a control room at night; Luna, deep purple from a plum ground to pale lilac; two light ones, Via Lactea, bronze on pale verdigris, and Sol, black on a soft butter yellow; and a pair in the Ember palette, Greek Fire, warm graphite with one coral spark for threats, and Star Shell, the same on warm parchment. That pair keeps the palette's own alarms, which are not set apart for red-green colour blindness: with deuteranopia, caution and threat look alike. Then the terminals: PF3, a mainframe terminal's green screen; No Scroll, the white phosphor of a famous minicomputer terminal; Gold Key, the amber of its successor; and Common Ghost Environment, the tan and slate of a Unix workstation's desktop. Then the home computers, oldest first: HGR and HGR2, the two colour sets of one machine's high-resolution screen; YG-80 (Garbage Scow), the bluish white of another, which its owners nicknamed after rubbish; Player Missile, the single blue of a home computer named for its sprites; Palette One, the four colours of an early PC's graphics card; Field Service, in the blue of an old PC; Solid State, the fifteen colours of a machine whose title screen opened with a band of colour bars; Mode 7, the teletext colours of a school computer; Rubber Keys, the bright colours on black of a small computer with a rubber keyboard; Breadbin, the light blue on blue of an old home computer; Screen 1, the white on blue of a home computer standard; Locomotive, the yellow on deep blue of one that came with its own monitor; Jackintosh, the green desktop and white windows of an early 16-bit machine; Workbench, the royal blue, white and orange of its rival; Workbench 2, the grey of its later version; and Boss Key, an office desktop's colours on white. Copy one, change its colours and restart to make your own. If the file has a mistake, the trainer says so and uses its built-in themes.
 
@@ -924,7 +926,7 @@ Orders are not case-sensitive. Contacts are named `s1`, `s2`, and so on.
 | `helm io`, `steer europa`, `away old wreck`, `beam io` | Turn relative to a charted body or a pencil note, by its name, as the ruler finds them: bow on, stern on or abeam. Case does not matter. A name with nothing charted or noted behind it is refused |
 | `helm n2`, `away n1`, `beam n2`, `helm anvil station` | In a career fight, turn relative to a charted mark as the contacts table numbers it, or a berth by its name: `n1` is the way out of a well while the boat is inside one (the nearest point of its edge, straight out), then the berths in reach. Bow on, stern on or abeam, as for a body |
 | `right 20`, `left 15` | Turn by that many degrees |
-| `pitch 10`, `pitch +10`, `up 10`, `down 5` | Set or change pitch |
+| `pitch 10`, `pitch -10`, `up 10`, `down 5` | Set or change pitch. `pitch` sets the angle, as `helm` sets a heading: `pitch 10` puts the nose 10° up, `pitch -10` 10° down, and `pitch 0` levels it. `up 10` and `down 5` change it by that much from where it is, as `right` and `left` turn |
 | `ahead one third`, `ahead two thirds`, `ahead standard`, `ahead full`, `ahead flank`, `thr 40` | Drive output: 25%, 50%, 75% and 100%. Flank is full with the drive pushed past its rating (see `push`); any other step brings it back. `all ahead ...` works too, and `slow` and `half` are the older names for one third and two thirds |
 | `all stop` | Cut the drive and release assist: drift. A civilian hull's autopilot stays on and brings the ship to rest |
 | `speed 1.5`, `assist on`, `assist off` | Flight assist (needs a compensator; the navy has none) |
@@ -1002,7 +1004,7 @@ Orders are not case-sensitive. Contacts are named `s1`, `s2`, and so on.
 | `brief` | The briefing again, with the goals and the current hint (`t`). See [Goals](#goals) |
 | `night`, `night transit` | Open the night orders, or set a preset: `standing`, `transit`, `patrol`, `ambush` |
 | `call me on ping`, `call me pause on contact`, `call me log on transient`, `call me never on lost` | How far a kind of event reaches you: x1, pause, log or record. The words are `contact`, `regained`, `lost`, `called`, `solution`, `transient`, `manoeuvre`, `ping`, `cloud`, `objective`, `mine`, `air`, `collision`, `calls`, `torpedo`, `hit`, `end` |
-| `call me at 02:00`, `call me battery 30`, `call me waypoint`, `call me off` | Your own calls, or none |
+| `call me at 14:00` (galactic), `call me at t02:00` (tactical), `call me battery 30`, `call me waypoint`, `call me off` | Your own calls, or none |
 | `call s3 hostile`, `name s3 fat one`, `ignore s3`, `pin s3` | The captain's own call on a contact |
 | `save`, `save before the attack` | Save the exercise, under a name or the exercise clock (not in iron mode) |
 | `recover` | Bring aboard what lies close aboard: within 2 km and all but stopped, for 10 minutes. In a lesson, a practice shot adrift by her beacon (see [Practice shots](#practice-shots)); in a career fight, the people of a lifeboat or pod (see [Dropping in](#dropping-in)) |
@@ -1136,16 +1138,16 @@ Three voices run the boat, and each works on its own.
 
 Both can be wrong. Every bearing carries some error, and an array can read a few degrees off. A solution can settle on the wrong range. A damaged system reads worse. A crew can call a destroyer a sweeper. That is part of the boat: weigh what you are told, check one source against another, and use the debrief's true picture afterwards to learn which one misled you.
 
-You will see them disagree. Fire control grades a solution by its own error alone, so a fit to a craft that dodges can come out FAIR at an impossible range. The crew check each new solution: against the [range band](#the-range-band), against the last solution, and against how hard a ship can burn (see [Reading a contact](#reading-a-contact)). When it lies past anything the contact could be, for one, they say so: `SENSORS  We don't believe fire control's range on S9. Nothing she could be is loud enough to be heard so faintly from there: we make her inside 2140 km. Your call, Captain.` The grade stays as fire control gave it, and the table shows `FAIR?`. Your own fire control fires on its own grade; whether to shoot is up to you. A computer captain, by contrast, acts on its crew's call. A wrong class call can make the crew doubt a right solution, too.
+You will see them disagree. Fire control grades a solution by its own error alone, so a fit to a craft that dodges can come out FAIR at an impossible range. The crew check each new solution: against the [range band](#the-range-band), against the last solution, and against how hard a ship can burn (see [Reading a contact](#reading-a-contact)). When it lies past anything the contact could be, for one, they say so: `SENSORS  We don't believe fire control's range on S9. Nothing she could be is loud enough to be heard so faintly from there: we make her inside 2140 km. Your call, Captain.` The grade stays as fire control gave it, and the table shows `FAIR?`. Your own fire control fires on its own grade; whether to shoot is up to you. A computer captain, by contrast, acts on their crew's call. A wrong class call can make the crew doubt a right solution, too.
 
 ### The waterfall: reading traces
 
-The waterfall is signal strength by bearing (across) against time (down, newest at the top). On the true display, turning your own boat doesn't move a trace; moving it does, slowly. On the relative display, a turn kinks every trace by the amount you turned, so a kink that every trace shares is you, and a bend in only one trace is the contact.
+The waterfall is signal strength by bearing (across) against time (down, newest at the top). On the true display, turning your own boat doesn't move a trace; moving her does, slowly. On the relative display, a turn kinks every trace by the amount you turned, so a kink that every trace shares is you, and a bend in only one trace is the contact.
 
 | You see | It means | What to do |
 |---|---|---|
 | Speckle everywhere, no pattern | Background hiss. Nothing there, or nothing you can hear yet. | Wait, drift, keep your own emissions down. |
-| A faint streak that comes and goes on one bearing | A quiet ship at the edge of hearing. The tracker may not call it yet. | Stay quiet and keep listening; it firms up as range closes or as you go quieter. |
+| A faint streak that comes and goes on one bearing | A quiet ship at the edge of hearing. The tracker may not call her yet. | Stay quiet and keep listening; it firms up as range closes or as you go quieter. |
 | A trace that stays on one bearing and gets **brighter** | **Constant bearing, closing.** Something is coming straight at you, or you at it. The classic warning. | Treat it as a threat. Change course to make the bearing move, or get ready. |
 | A trace that stays on one bearing and fades | Constant bearing, getting fainter. She may be opening, or going quiet where she is, and the trace cannot tell you which. | Solve her before you act on it. |
 | A trace that **slants** | The bearing is changing: a crossing target. Steeper slant means faster across your bow, or closer. | Good for TMA: a moving bearing gives range. |
@@ -1155,6 +1157,7 @@ The waterfall is signal strength by bearing (across) against time (down, newest 
 | A neutral grey band | Your baffles, the deaf arc astern. It turns with your nose. | Clear your baffles now and then (drills). |
 | A tinted band | A nebula's bearings, in its kind's colour. Inside an ion cloud the speckle turns coarse: that is the static. | See Nebulas. |
 | Static blocks and `NO SIGNAL` | Your array is damaged or failed. | Damage control; `repair array`. |
+| Dead segments (`E`, `r`, `8`) and `ERROR` on the contacts table or the chart | The array that feeds them is damaged or failed. | Damage control; `repair array`. |
 
 ### The bearing rose
 
@@ -1166,7 +1169,7 @@ Nothing comes with a name. A contact is `unknown` until your crew has heard enou
 
 **Crews can be wrong.** Each new call has a chance of naming the runner-up, higher with a green or tired crew, and it stands until the evidence is overwhelming. The call in the table is the crew's opinion, not a fact.
 
-**A transponder is a claim.** It gives a name, a class and a position at once, but only what the ship says of itself. A position report gives you a range and a solution without a sound, and the tracker treats it like an echo. If the signature doesn't fit the class, or three reports running don't fit the bearings your own array measures, the crew marks it `suspect` and it stops reading friendly. A false position also leaves the track, which goes on from your bearings alone. A lie along your line of sight doesn't show on the bearing until one of you moves, so a solution from a beacon is only as good as the beacon. Some lessons use older beacons that give no position.
+**A transponder is a claim.** It gives a name, a class and a position at once, but only what the ship says of herself. A position report gives you a range and a solution without a sound, and the tracker treats it like an echo. If the signature doesn't fit the class, or three reports running don't fit the bearings your own array measures, the crew marks it `suspect` and it stops reading friendly. A false position also leaves the track, which goes on from your bearings alone. A lie along your line of sight doesn't show on the bearing until one of you moves, so a solution from a beacon is only as good as the beacon. Some lessons use older beacons that give no position.
 
 **The vessel window** (`info s1`, or `info` for the latest heard) shows the call, the classes it could be with their odds, the beacon's claim and reported position (and when it was last heard, once it falls silent), how long you have listened, and, once a class is called, what that class carries.
 
@@ -1183,7 +1186,7 @@ When the lines say the crew is wrong, overrule them: **`classify s1 destroyer`**
 
 The contacts table holds one row per contact. Read it left to right:
 
-- **`HEAR`:** which sensors have it. `P` (passive array) is the usual, and it means you found the ship, not that it announced itself. `X` means it is broadcasting a transponder beacon, and clears a minute after it goes dark. A small `x` then marks a held contact whose beacon has gone silent in the last ten minutes: switched off, or out of hearing. `I` (infrared) on a quiet boat usually means its radiators are out or it is burning. `E` (EM) means it is **transmitting**: a hunting group sharing a contact, or a gun or beam firing. `M` (magnetic) means it is **close**: a magnetometer feels a running warship at about 15 to 20 km and a cold one at about 6 to 7 km.
+- **`HEAR`:** which sensors have it. `P` (passive array) is the usual, and it means you found the ship, not that she announced herself. `X` means it is broadcasting a transponder beacon, and clears a minute after it goes dark. A small `x` then marks a held contact whose beacon has gone silent in the last ten minutes: switched off, or out of hearing. `I` (infrared) on a quiet boat usually means her radiators are out or she is burning. `E` (EM) means it is **transmitting**: a hunting group sharing a contact, or a gun or beam firing. `M` (magnetic) means it is **close**: a magnetometer feels a running warship at about 15 to 20 km and a cold one at about 6 to 7 km.
 - **`SIG`:** how far above your threshold the signal is, in dB. Near 0: faint, it will flicker. A **rising** SIG is a contact closing or getting louder, and a **falling** one a contact opening or going quiet: the level alone cannot tell which. Only a solution gives range (see *Trust the geometry*, section 9). A sudden jump of 6 dB or more is a transient.
 - **`TMA`:** how far to trust the range, course and speed:
 
@@ -1201,13 +1204,13 @@ The contacts table holds one row per contact. Read it left to right:
 - **`AGE`:** how long since last heard. An old `HELD` contact is a guess about the past.
 - **`DZ km`:** how far above (`+`) or below (`-`) you it is, once you know its range.
 
-Your own torpedoes are listed below as `T1`, `T2`…: dead-reckoned estimates (`est`) unless linked (`link`), with the time to impact counting down in the last column.
+Your own torpedoes are listed below as `T1`, `T2`…: dead-reckoned estimates (`est`) unless linked (`link`), with the time to impact counting down in the last column. Your countermeasures follow them in your own colour, `○B1` for a noisemaker buoy and `◎D1` for a decoy, numbered in the order you dropped them: `buoy` or `decoy`, `own` in the `HEAR` column, `LOUD` in `STAT`, and the seconds each has left.
 
 ### The nav plot and the chart
 
 On the **nav plot**, lines of bearing run from where you were when you heard each bearing. **Parallel lines mean no range**: you have been flying straight. **Lines that cross mean a leg change worked**, and the target is where they cross. The ellipse is where the target probably is (2σ); a long thin ellipse lying along the bearing means range is the doubt, not bearing. The dotted line from it is where its estimated course takes it in ten minutes. If that line points at you, it is closing; if it runs across your bow, it is crossing, and a torpedo needs to lead it.
 
-On the **chart**, a `✕` is where a contact *was*, not where it is: read the age (`S1 12m`). A coasting ship has moved by its speed times that age. Marks fade over an hour; trust a fresh one, treat an old one as a place to start looking. `✱` marks mines, which don't move.
+On the **chart**, a `✕` is where a contact *was*, not where it is: read the age (`S1 12m`). A coasting ship has moved by her speed times that age. Marks fade over an hour; trust a fresh one, treat an old one as a place to start looking. `✱` marks mines, which don't move.
 
 ### The captain's summaries
 
@@ -1222,7 +1225,7 @@ On the **chart**, a `✕` is where a contact *was*, not where it is: read the ag
 | `AIR` | Fresh, the time until the crew starts to slip, or the crew's performance | under 90%: sensor operators miss faint contacts, reloads and the helm slow |
 | `SHOWING` | What the world sees: EF in dB, infrared, the magnetic field in A·m² (and `×1.8 manoeuvring` while a turn adds to it), transmitting | compare with the hunters' hearing ranges in the ship registry; `mag status` says how close a magnetometer must come |
 
-**Damage control** in words: the hull, what the parties are on and how long ("working again in about 4 min"), and what you can and can't do by job: `MOVE`, `POWER`, `HEAR`, `FIGHT`, `TALK`. A job that says `OK` is fine; anything else names the system and how bad.
+**Damage control** in words: the hull, what the parties are on and how long ("4 min to working order"), and what you can and can't do by job: `MOVE`, `POWER`, `HEAR`, `FIGHT`, `TALK`. A job that says `OK` is fine; anything else names the system and how bad.
 
 ### The pills, and what to do
 
@@ -1289,7 +1292,7 @@ The header shows the burn as it runs (`BURN TO 2.50 · 1.83 km/s`), and the log 
 - **You keep your velocity until you burn.** Turning the nose does not change where you are going. Only thrust does. That is why the console shows heading and course separately.
 - **The main drive pushes along the nose.** To change course, point the nose where you want the change to go and burn. To stop, turn around and burn against your motion.
 - **Everything is slow.** Turns build up and ease off; the drive takes time to spool. Plan ahead.
-- **Speed is silent; the drive is loud.** There is no water in space. A ship coasting at any speed makes only its reactor hum. Burning can be twenty decibels louder. **Drifting is free and quiet.**
+- **Speed is silent; the drive is loud.** There is no water in space. A ship coasting at any speed makes only her reactor hum. Burning can be twenty decibels louder. **Drifting is free and quiet.**
 - **Even a whisper of the drive carries.** The drive's noise follows its power: a 1% burn is still about 24 dB over a silent boat, and a destroyer hears it from thousands of km. Its plume shows on infrared too. So a ghost skipper plans the approach early, while every hunter is far off, and changes course then; later, she drifts.
 
 **Gravitic thrusters: small course corrections.** A ghost carries gravitic thrusters, built for creeping alongside a tender or into a berth, and a skipper presses them into service to bend a course unheard. `grav on` hands the telegraph's orders to them, and `grav off` gives them back to the drive; the header shows `GRAV` while they have them. They are silent on the array and on infrared, with no plume. They are weak, about a tenth of a km/s an hour at full, and they only turn the course: they push across your motion, never along it, so they add no speed and cannot brake. Point the nose where you want the course to go, and give the order. They spend propellant for what they change, as the drive would. And while they push they throw a magnetic field: early in the war the magnetometers barely feel it, but late in the war, when magnetics is the hunters' keenest sense, it is their tell, and a magnetic mine feels it too.
@@ -1297,7 +1300,7 @@ The header shows the burn as it runs (`BURN TO 2.50 · 1.83 km/s`), and the log 
 **Ultra-quiet turns on the gravitic thrusters.** That is what sets it apart from silent running: rigged for ultra-quiet, every course change goes to the thrusters, silent but slow and magnetic. `grav off` keeps the drive while you stay ultra-quiet, and `normal` hands the telegraph back to the drive. One rule always holds: an order the thrusters can't carry out (`burn to`, `burn 30`, `full stop`, `slow to`, flank) takes the telegraph back to the drive at once, and the engine room says so.
 - **Propellant is limited.** Every burn spends it. The registry lists each class's total.
 
-**Flight assist.** If your ship has a compensator, `C` engages flight assist: it fires thrusters to keep your velocity along the nose at a set speed, so the ship flies the way you point it. A civilian hull's thrusters are movable: they swivel to push from any side, so the autopilot can hold a course, cancel a drift or stop her without turning end for end. They are slow, about three quarters of a hauler's main drive, and loud: quieter than the drive, but far louder than a drifting hull, and the autopilot's radar radiates the whole time it is on. It is real thrust. It costs propellant, it can be heard, and near a moon it has to fight gravity the whole time. Use it to get somewhere; switch it off to hide.
+**Flight assist.** If your ship has a compensator, `C` engages flight assist: it fires thrusters to keep your velocity along the nose at a set speed, so the ship flies the way you point her. A civilian hull's thrusters are movable: they swivel to push from any side, so the autopilot can hold a course, cancel a drift or stop her without turning end for end. They are slow, about three quarters of a hauler's main drive, and loud: quieter than the drive, but far louder than a drifting hull, and the autopilot's radar radiates the whole time it is on. It is real thrust. It costs propellant, it can be heard, and near a moon it has to fight gravity the whole time. Use it to get somewhere; switch it off to hide.
 
 The autopilot holds a speed, not a destination. Point her at a contact, a waypoint or a chart position (`steer s1`, `helm wpt`, `point`) and she flies straight at it at the speed you set, through it and on past. She does not slow down as she comes near, and she does not stop there. To stop, order `all stop` (or press `x`), which brings her to rest on the thrusters; how far she runs on while she stops depends on her speed. The helm's reply to an order that points her at something says this while the autopilot is on.
 
@@ -1333,7 +1336,7 @@ signal excess = target's emissions − loss over distance − your background �
 
 Near zero excess a contact fades in and out. Well above zero it is held steadily, with a sharper bearing.
 
-**Why arrays differ.** A bigger array hears better. Doubling an array's width gives it four times the area, so it gathers about 6 dB more of a passing signal, and its bearings are twice as sharp, because a beam narrows as the array widens. Big ships carry big arrays. The cruiser tows the largest in the fleet, 20 m across, well clear of its own hull, so half as much of its own noise leaks in: the finest ears in the fleet, with a wide deaf arc astern (70°). The ghost's array is half that width. She makes up for it by being the quietest ship in the fleet. Who hears whom first depends on what each ship gives off as well as on what each can hear, and a destroyer gives off 38 dB more than a drifting ghost. Real navies made the same trade: big ships with long towed arrays hear best, and small, quiet boats are heard least.
+**Why arrays differ.** A bigger array hears better. Doubling an array's width gives it four times the area, so it gathers about 6 dB more of a passing signal, and its bearings are twice as sharp, because a beam narrows as the array widens. Big ships carry big arrays. The cruiser tows the largest in the fleet, 20 m across, well clear of her own hull, so half as much of her own noise leaks in: the finest ears in the fleet, with a wide deaf arc astern (70°). The ghost's array is half that width. She makes up for it by being the quietest ship in the fleet. Who hears whom first depends on what each ship gives off as well as on what each can hear, and a destroyer gives off 38 dB more than a drifting ghost. Real navies made the same trade: big ships with long towed arrays hear best, and small, quiet boats are heard least.
 
 **Baffles.** Every array is deaf in a cone astern, where its own drive is. A ship behind you can be close and silent. To check, turn: this is called *clearing your baffles*.
 
@@ -1348,7 +1351,7 @@ Target motion analysis turns a series of bearings into a range, course and speed
 > [!IMPORTANT]
 > **You must manoeuvre.** If you fly a straight line, range cannot be worked out, however long you listen. Change course (a *leg change*), burn briefly, drift again, and the solution firms up. Watch it happen on the nav plot: the lines of bearing start to cross.
 
-**Quality** is the uncertainty compared with the range: `GOOD` under 10%, `FAIR` under 30%, otherwise `POOR`. `POOR` solutions show no numbers, because they mean nothing yet. If the target manoeuvres (a transient), its solution starts over. Before it calls a solution `GOOD`, fire control also works the bearings again from a nearer and a farther start. If another track at a different range fits them about as well, the range is not known, and the grade drops to match. The grade is fire control's own and nobody else changes it. The crew judge it separately: they will not call a target that manoeuvred better than `FAIR` until she has run steady for five minutes (a ping echo skips the wait), and they say when they doubt a solution for that or another reason. Fire control will fire on its own grade; whether to wait for the crew is your call (see [The computer, the crew and you](#the-computer-the-crew-and-you)).
+**Quality** is the uncertainty compared with the range: `GOOD` under 10%, `FAIR` under 30%, otherwise `POOR`. `POOR` solutions show no numbers, because they mean nothing yet. If the target manoeuvres (a transient), her solution starts over. Before it calls a solution `GOOD`, fire control also works the bearings again from a nearer and a farther start. If another track at a different range fits them about as well, the range is not known, and the grade drops to match. The grade is fire control's own and nobody else changes it. The crew judge it separately: they will not call a target that manoeuvred better than `FAIR` until she has run steady for five minutes (a ping echo skips the wait), and they say when they doubt a solution for that or another reason. Fire control will fire on its own grade; whether to wait for the crew is your call (see [The computer, the crew and you](#the-computer-the-crew-and-you)).
 
 **A solution is an estimate, never the truth.** Fire control works from bearings, and every bearing carries a little error, so even a GOOD solution can be off, and now and then badly off. That is how tracking by ear works, and the trainer keeps it so on purpose: the debrief's true picture shows how far off you were. Another leg sharpens a solution. A straight runner trusts it completely, so it pays to wait for GOOD; a homing torpedo corrects its own aim on the way.
 
@@ -1356,10 +1359,10 @@ Target motion analysis turns a series of bearings into a range, course and speed
 
 ### Doppler
 
-The passive array also reads the **Doppler shift** on a target's narrowband lines: how fast it is opening or closing along the line of sight, relative to you. It is as sharp as the bearing in proportion, about 10 m/s for an attack boat's array at the threshold, and sharper on a strong signal. What it does for you:
+The passive array also reads the **Doppler shift** on a target's narrowband lines: how fast she is opening or closing along the line of sight, relative to you. It is as sharp as the bearing in proportion, about 10 m/s for an attack boat's array at the threshold, and sharper on a strong signal. What it does for you:
 
 - **It speeds up TMA.** Bearings alone can't give range from one straight leg; bearings with Doppler can (a test leg: 2,037 ± 34 km against a true 2,042). The solver allows for a target that may have changed course or speed: every bearing and Doppler reading counts for less the older it is, by how far a target could have strayed since, so fresh data leads and a manoeuvre doesn't drag the solution off.
-- **It catches manoeuvres, even silent ones.** Once a contact has a FAIR or better solution, every Doppler reading is checked against what the solution predicts. When they drift apart by more than 50 m/s, the log calls it (`S1 manoeuvring, bearing 040°: its Doppler is off the solution. Starting over.`) and TMA starts over from there, as it does after a transient. A target that turns on its thrusters without lighting its drive can no longer hide the turn.
+- **It catches manoeuvres, even silent ones.** Once a contact has a FAIR or better solution, every Doppler reading is checked against what the solution predicts. When they drift apart by more than 50 m/s, the log calls it (`S1 manoeuvring, bearing 040°: its Doppler is off the solution. Starting over.`) and TMA starts over from there, as it does after a transient. A target that turns on her thrusters without lighting her drive can no longer hide the turn.
 
 ### Working the track by hand
 
@@ -1450,8 +1453,8 @@ Torpedoes are the main weapon, yours and the enemy's. A torpedo is a small, fast
 |---|---|---|
 | Goes | to the point in space fire control aimed it at | after the loudest enemy its seeker hears, once armed |
 | Against a coasting target | exact, if your solution is good | good |
-| Against a target that burns after launch | misses | follows it |
-| Against a quiet target | fine, if you had a track before it went quiet | hears it only close in |
+| Against a target that burns after launch | misses | follows her |
+| Against a quiet target | fine, if you had a track before she went quiet | hears her only close in |
 | After its burn | coasts, almost silent | keeps burning while it steers |
 
 **Fire control** aims a shot at a contact from *your* TMA solution, the way a WWII attack team set up a torpedo data computer. It needs at least a `FAIR` solution. A `GOOD` one is usually a hit; a `FAIR` one wants a spread (`salvo 3 s1`). The log reports each shot's course, run and time to impact, and the contacts table counts it down.
@@ -1459,7 +1462,7 @@ Torpedoes are the main weapon, yours and the enemy's. A torpedo is a small, fast
 **Arming distance.** Like American WWII torpedoes, a warhead arms only after the torpedo is 40 km from the boat that fired it, so the blast can't reach the launcher. **Inside that distance a hit is a dud.** Torpedoes are useless at close range; fire control warns you when the meeting point is too close. It also warns when the run to the meeting point passes through a charted moon or planet ("The run crosses Mere: it will strike it.") or a rock field ("rock may stop it").
 
 - **Boost, then coast.** `fire s1 burn 30` burns for 30 seconds and then coasts silently: a straight runner coasting is heard only from a few tens of km. Fire control allows for the shorter burn. **The speed setting** does the sum for you, as a WWII torpedo's speed setting did: `fire s1 speed 2` (or `fire 045 speed 2`) burns until the torpedo makes 2 km/s over your own speed, and the log gives the burn (`Set for 2.0 km/s: a 40 s burn`). A Mk 1 makes 6 km/s flat out, a Mk 4 about 8, a Mk 5 or Mk 0 about 3.6; a speed past the torpedo's best is refused with its top. Slower is quieter and shorter-ranged, and gives the target longer to move. Use a burn time or a speed, not both.
-- **A launch has an edge.** A ghost launches cold, but the launch is still louder than the boat, even with its reactor up: a destroyer hears it to about 600 km. The torpedo's motor is small, and is heard no farther than the boat itself, about 250 km. Fire from beyond 600 km and nobody hears you shoot, but a straight runner reaches only about 1,200 km flat out and a homing torpedo about 1,000, so the band is narrow, and a solution is worse the farther off you are. Inside it, the launch is a transient anyone listening can hear, with its bearing. A warship's tubes are far louder.
+- **A launch has an edge.** A ghost launches cold, but the launch is still louder than the boat, even with her reactor up: a destroyer hears it to about 600 km. The torpedo's motor is small, and is heard no farther than the boat herself, about 250 km. Fire from beyond 600 km and nobody hears you shoot, but a straight runner reaches only about 1,200 km flat out and a homing torpedo about 1,000, so the band is narrow, and a solution is worse the farther off you are. Inside it, the launch is a transient anyone listening can hear, with its bearing. A warship's tubes are far louder.
 - **Tubes reload** from the magazine, with the same kind if any is left, or the kind you ordered. Reloading takes minutes, and each torpedo room's crew loads one tube at a time: fire all three bow tubes and the last is ready three reloads later. The stern tube has a room and a crew of its own. See [Choosing what's in the tubes](#choosing-whats-in-the-tubes).
 - **A hit is heard:** a detonation, and breaking-up noises if it sank her. There is no sound in space: the crew keeps the old name for the burst of EF and heat as her reactor and power fail and her air vents. With none, the torpedo reached a hull that stayed afloat. See [What a hit does](#what-a-hit-does). A torpedo that runs out its time without a hit scuttles itself, and the log says so.
 - **Gravity is not in fire control's sums.** Near a moon, a straight runner curves and misses.
@@ -1471,7 +1474,7 @@ A torpedo does damage in **hull points**, set by its warhead and how close it pa
 - **The pass decides.** A warhead does the most at the hull and falls off across the kill zone. At the edge a proximity burst does a quarter of its best. A near miss hurts, and a direct hit hurts far more.
 - **Small hulls still die to one good hit.** A ghost, a hauler, a raider or a freighter goes with one. A near miss can leave any of them afloat, hurt and angry.
 - **Big hulls do not.** A destroyer takes one good hit and is usually crippled by it. A cruiser takes three or four, and a fleet tanker four or five. Bring the salvo the target needs, and count what is left in the racks before you start.
-- **A hull that lives knows.** Its captain knows which way the torpedo came from and goes back down that line. Its mates go to the blast as they would to a sinking, and merchants run. Only a sinking counts for tonnage and goals, so a crippled ship left behind pays nothing.
+- **A hull that lives knows.** Her captain knows which way the torpedo came from and goes back down that line. Her mates go to the blast as they would to a sinking, and merchants run. Only a sinking counts for tonnage and goals, so a crippled ship left behind pays nothing.
 
 **What the crew can tell you.** A hit that leaves a hull afloat says nothing of what it broke. For a quarter of an hour after the hit, the sensor station watches the contact and reports what changes, once each, in the log and on the vessel panel's `READS AS` line:
 
@@ -1480,7 +1483,7 @@ A torpedo does damage in **hull points**, set by its warhead and how close it pa
 - **She has not been heard since the hit:** she may be crippled and dark.
 - **She has not pinged since the hit**, when she was pinging before: her pinger may be out.
 
-Every one is an estimate. A captain who cuts her drive and goes silent reads exactly as a hurt one does, and the crew says so. They report only what the boat's own sensors heard.
+Every one is an estimate. A captain who cuts their drive and goes silent reads exactly as a hurt one does, and the crew says so. They report only what the boat's own sensors heard.
 
 **Sizing a salvo.** Fire control's default spread covers your solution's error, so that one torpedo in the fan reaches the hull. Against a ship you can sink in one, that is what you want. Against a cruiser or a tanker, a tight salvo on a `GOOD` solution puts more warheads on one hull: give the degrees yourself (`salvo 4 s1 0.2`). Once the crew has called a class, the fire control window's chosen row and `check s1` give the crew's count of good hits to sink it. It is an estimate, and only as good as the call.
 
@@ -1530,7 +1533,7 @@ Computer captains don't use carriers yet.
 
 **What a failure tells the enemy.** Each one tells a different story. A premature is a blast on the way from your boat, heard for 1,500 km, and enemy captains go to it. A dud that strikes tells its target which way it came from, and the captain goes back along that line. A wide run tells nobody.
 
-**The war.** Torpedoes improve as the war goes on. In the war campaign, early war's dud, premature and wide odds are half as high again as this table, and late war's are 0.6 of it, for both sides. A boat keeps the odds it sailed with.
+**The war.** Torpedoes improve as the war goes on. In the war campaign, early war's dud, premature and wide odds are half as high again as this table, and late war's are 0.6 of it, for both sides. A boat keeps the odds she sailed with.
 
 ### The exploder setting
 
@@ -1574,7 +1577,7 @@ The mine bay does not use the tubes, so an empty tube holds nothing back for a m
 
 ### Choosing the load before sailing
 
-On the title screen, `l` steps through the loads a boat may sail with, and shows what each one trades. The choice holds for every launch from that screen. Today the attack boat has four besides the standard. A hull without that load sails with its standard one.
+On the title screen, `l` steps through the loads a boat may sail with, and shows what each one trades. The choice holds for every launch from that screen. Today the attack boat has four besides the standard. A hull without that load sails with her standard one.
 
 | Load | Carries | What it trades |
 |---|---|---|
@@ -1593,7 +1596,7 @@ Two things to throw at a torpedo, or at a hunter:
 - **Static buoy** (`j`, or `buoy` on the conn): drops astern and roars for 90 seconds, louder than any hull at rest. Anyone listening toward it hears its static on top of everything near its bearing, so targets there fade. A homing torpedo chases the loudest thing in its cone, so it goes for the static buoy.
 - **Decoy** (`d`, or `decoy`, or `decoy 090` for a course): a drone that sounds and echoes like your ship did at the moment you launched it, and runs on along your course (or the one you give it) for ten minutes. A tracker or a seeker can't tell it from you.
 
-The `CM` gauge shows what you have left and the launcher's reload. Your countermeasures are on the nav plot as `○` (static buoy) and `◎` (decoy) with their seconds left.
+The `CM` gauge shows what you have left and the launcher's reload. Your countermeasures are on the nav plot as `○` (static buoy) and `◎` (decoy) with their seconds left, and on the rose and in the contacts table as `○B1` and `◎D1`.
 
 **A drilled crew is harder to fool.** A seeker can't tell a lure from a ship, but a crew may, given time. Once the crew calls a contact a lure, a drilled captain leaves it alone. Green and pirate crews chase anything loud.
 
@@ -1601,7 +1604,7 @@ The `CM` gauge shows what you have left and the launcher's reload. Your counterm
 
 ### Coilguns and beams
 
-Destroyers carry a **coilgun**; cruisers carry a coilgun and two **beams**; a ghost carries one weak beam, its deck gun. Both wear down a hull a little at a time: watch `HULL`.
+Destroyers carry a **coilgun**; cruisers carry a coilgun and two **beams**; a ghost carries one weak beam, her deck gun. Both wear down a hull a little at a time: watch `HULL`.
 
 **Armour** depends on the hull and what it is made of. A ghost's hull is built to damp its emissions, the opposite of armour, so it takes every hit in full. Merchants carry commercial plate, raiders and hunters light steel, destroyers heavy steel, and cruisers ceramic laminate, which shrugs off a beam's heat best. Armour stops slugs and beams. A torpedo or mine blast is too big for plate, and the hull's frames answer for it: see [What a hit does](#what-a-hit-does).
 
@@ -1615,8 +1618,8 @@ Destroyers carry a **coilgun**; cruisers carry a coilgun and two **beams**; a gh
 
 - **Coilgun** (`g`, or `coil s1`; `gauss s1` and `rail s1` still work). A row of coils pulls an iron slug down the barrel and fires a burst at 10 km/s, aimed where the target will be and spread across its uncertainty. Slugs are silent in flight, but the coils leave them magnetised: a ship with a magnetometer feels a burst passing within a few tens of km. It gets a log line (`MAG  Coilgun slugs passing, bearing 045°, 18 km. Someone is firing at us.`), short marks on the rose's ring and `∴` marks on the plot in the magnetic colour. That is a second or two before they pass, too late to dodge, but it tells you someone is firing at you and roughly where from. The burst itself thumps on sound and flashes on EM. Fire control needs a ping echo from the last 30 seconds or a FAIR solution, and won't shoot beyond 60 km: very short range, but rapid fire with no long charge, and it chews through a ghost's bare hull in a single burst. Ping, then fire.
 - **Coilgun burst into an area** (`K`, or `coil s1 area`). A burst into the area of your estimate of S1: its solution, or the middle of its range band. It needs no solution, hits only by chance, and tells everyone where you are.
-- **Beam** (`lase s1`): one shot from a capacitor, which then takes a long time and a lot of power to charge: a cruiser's two each take 60 s and between them the whole reactor; a ghost's one takes 90 s and most of its reactor. Light arrives at once, so nothing dodges it. It hits if your aim is good, which takes a sharp bearing and a fresh echo: easy close in, hopeless at the limit of its reach (200 km for a cruiser, 60 km for a ghost). A miss wastes the charge. Its damage falls with the square of range. Every shot lights you up on every ESM receiver for thousands of km, and the `BEAM` pill shows while a capacitor charges. A hit also heats the target's hull: a ship under a beam glows on infrared for minutes afterwards, which makes it easier to find again. A beam is light, so the ship it hits sees where it comes from: `BEAM ON US from bearing 180`, with a flash on the rose. Fire it again and again and the shooter's bearings pile up.
-- **Beam against a torpedo:** a beam can shoot down a torpedo, and any hit kills it. The sum is how late you find it against how long a shot takes to come round: hold your fire until it is close, because a shot at long range is usually wasted. A cruiser that does stops most single torpedoes, but it has two shots, so a spread of three gets through. A ghost's deck gun is a lucky shot, no more. A torpedo that coasts in from far off may not be found in time at all.
+- **Beam** (`lase s1`): one shot from a capacitor, which then takes a long time and a lot of power to charge: a cruiser's two each take 60 s and between them the whole reactor; a ghost's one takes 90 s and most of her reactor. Light arrives at once, so nothing dodges it. It hits if your aim is good, which takes a sharp bearing and a fresh echo: easy close in, hopeless at the limit of its reach (200 km for a cruiser, 60 km for a ghost). A miss wastes the charge. Its damage falls with the square of range. Every shot lights you up on every ESM receiver for thousands of km, and the `BEAM` pill shows while a capacitor charges. A hit also heats the target's hull: a ship under a beam glows on infrared for minutes afterwards, which makes her easier to find again. A beam is light, so the ship it hits sees where it comes from: `BEAM ON US from bearing 180`, with a flash on the rose. Fire it again and again and the shooter's bearings pile up.
+- **Beam against a torpedo:** a beam can shoot down a torpedo, and any hit kills it. The sum is how late you find it against how long a shot takes to come round: hold your fire until it is close, because a shot at long range is usually wasted. A cruiser that does stops most single torpedoes, but she has two shots, so a spread of three gets through. A ghost's deck gun is a lucky shot, no more. A torpedo that coasts in from far off may not be found in time at all.
 
 **Why a ghost uses torpedoes.** Guns and beams give the shooter away: the thump, the EM flash and the beam's own light all point back at you. A torpedo, used well, hides where it came from, is hard to see on its way, and does more damage at a stroke than either. Warships are big, loud and heavy; they rush in and use the beam at medium range and the coilgun close in. That is why a destroyer that has found you wants to get close.
 
@@ -1626,7 +1629,7 @@ Destroyers carry a **coilgun**; cruisers carry a coilgun and two **beams**; a gh
 
 Mines wait. They are nearly silent, cold, small and still, and they never go off for their own side. A mine's blast is in hull points, like a torpedo's, but a mine has no aim to be true or wide: it does the same at any distance inside its zone.
 
-**What a mine hears.** An acoustic mine and a captor listen as a passive array does: they hear a ship's EF, the electric field its machinery gives off, which is loudest while its drive burns (see [Power, heat and signatures](#15-power-heat-and-signatures)). The acoustic mine keeps the old naval name, though nothing carries sound in the black. A magnetic mine hears nothing: it feels a hull's magnetic field, which no quiet running hides.
+**What a mine hears.** An acoustic mine and a captor listen as a passive array does: they hear a ship's EF, the electric field her machinery gives off, which is loudest while her drive burns (see [Power, heat and signatures](#15-power-heat-and-signatures)). The acoustic mine keeps the old naval name, though nothing carries sound in the black. A magnetic mine hears nothing: it feels a hull's magnetic field, which no quiet running hides.
 
 | Mine | Goes off | What it misses |
 |---|---|---|
@@ -1643,11 +1646,11 @@ Mines wait. They are nearly silent, cold, small and still, and they never go off
 | Gear | Lane | Speed | Heard | Its own field |
 |---|---|---|---|---|
 | Sweeper craft | 20 km wide | 0.3 km/s or less | next to nothing, and a faint pulse on a magnetometer | ceramic: a magnetic mine barely feels it |
-| Destroyer | 6 km wide | 0.15 km/s or less | loud on every array and magnetometer | steel: it still trips a magnetic mine about 4 km off, outside its lane |
+| Destroyer | 6 km wide | 0.15 km/s or less | loud on every array and magnetometer | steel: she still trips a magnetic mine about 4 km off, outside her lane |
 
 A working sweep clears magnetic mines within half its lane's width, and acoustic mines out to their own 15 km reach and that half-width again, since the sweep sets them off ahead of the hull. **A sweep does not stop captors.** A captor hears a loud ship from 100 km and fires long before any sweeper reaches it, and one that is swept fires at the loudest thing it hears. A captor misses a quiet ship, and its torpedo follows a lure like any homing torpedo.
 
-**Sweepers go out long before the fleet.** A sweeper works the whole well, with three days of crew. A carrier that has an enemy field on its chart sends two at once, however far off the field is: they fly out to its near edge, sweep side by side through it on the carrier's line, about 40 km of channel, and come home with the lane swept. `launch sweep` sends them from your own deck. A destroyer's captain sweeps only after mines go off near it, and only while it holds no contact, since its first job is the hunt.
+**Sweepers go out long before the fleet.** A sweeper works the whole well, with three days of crew. A carrier that has an enemy field on her chart sends two at once, however far off the field is: they fly out to its near edge, sweep side by side through it on the carrier's line, about 40 km of channel, and come home with the lane swept. `launch sweep` sends them from your own deck. A destroyer's captain sweeps only after mines go off near the ship, and only while they hold no contact, since their first job is the hunt.
 
 ![Torpedo in the black. The TORPEDO window gives its bearing and signal, the console is at condition red, and the rose tags the torpedo and the destroyer that fired it.](screenshots/torpedo-in-the-black.png)
 
@@ -1660,7 +1663,7 @@ A jammer is a transmitter that spams static on every band. Anyone inside its con
 > [!NOTE]
 > **The misconception:** that jamming hides the jammer. It does the opposite. A jammer is the loudest thing in the sky, on its true bearing. It hides *what lies behind it* from the ships *inside its cone*, and it breaks the lock of guided torpedoes. That is all it does.
 
-![Jammed in a duel. A destroyer jams the boat as it closes: the jamming strobe masks a wedge of the rose and lays a wall of static across the waterfall, and it tells the captain exactly where the destroyer is.](screenshots/duel-jammed.png)
+![Jammed in a duel. A destroyer jams the boat as she closes: the jamming strobe masks a wedge of the rose and lays a wall of static across the waterfall, and it tells the captain exactly where the destroyer is.](screenshots/duel-jammed.png)
 
 ### Who a jammer affects
 
@@ -1689,7 +1692,7 @@ flowchart TD
 
 There are two kinds:
 
-- **A ship's jammer** (`jam 045`, `jam s1` to follow a contact, `jam off`; add `low`, `half` or `full`): very directional. It jams only what is inside its cone (20° on a destroyer, 25° on a cruiser, 30° on a civilian set); outside the cone it does nothing. Warships run it at any setting; a **civilian set runs at low only**. A destroyer captain jams the ship it is attacking; an **escort** jams any raider it hears at once and moves between it and the traders it guards; and a **trader jams the pirate it is running from**: the common way for a merchant to break a pirate's lock.
+- **A ship's jammer** (`jam 045`, `jam s1` to follow a contact, `jam off`; add `low`, `half` or `full`): very directional. It jams only what is inside its cone (20° on a destroyer, 25° on a cruiser, 30° on a civilian set); outside the cone it does nothing. Warships run it at any setting; a **civilian set runs at low only**. A destroyer captain jams the ship they are attacking; an **escort** jams any raider she hears at once and moves between her and the traders she guards; and a **trader jams the pirate she is running from**: the common way for a merchant to break a pirate's lock.
 - **A jammer drone** (`jammer`, or `jammer 090` for a course): runs off on a bearing and jams all round for five minutes. The ghost carries two.
 
 **It costs.** A jammer draws power while it is on (10 MW on a destroyer: heat and battery), and a lower setting draws less and jams less (a quarter of the power is 6 dB less). It weakens with range, like any emission. **It blinds you that way**: its static floods your own array, so you can't hear anything inside your own cone (the IR telescope still sees heat). And **it is a confession**: inside the cone it is the loudest thing in the sky, on its true bearing; EM intercept hears it from any side. Use it when you have been found anyway.
@@ -1702,7 +1705,7 @@ There are two kinds:
 
 **ECCM** (`eccm on`, `eccm off`): if your array has it, switching it on rejects jamming (25 dB on a ghost, 12 to 15 on a warship) and narrows the masked sector. It isn't free: nulling is active electronics, so with it on you radiate a little more EF. Computer captains switch it on only while jammed. On a ghost it is a real trade: see past the jammer, or stay quiet.
 
-**Torpedoes: jamming's best use.** Jamming is mostly a defence against guided weapons. The drill: *torpedo in the black!* *Begin jamming!* (`J`, or `jam steady` then `jam s5`). Jam it steady: in a look-through pause the seeker can reacquire. A homing seeker inside your cone is swamped, loses its lock and runs on past, so jam toward it and get off its line. That is why a ghost keeps its torpedoes quiet until the last moment. A linked torpedo's datalink is cut when a jammer's cone covers it and outshouts the launcher's link (close to the launcher, the link burns through); it then runs on its last course. A straight runner, aimed by hand, has nothing to jam.
+**Torpedoes: jamming's best use.** Jamming is mostly a defence against guided weapons. The drill: *torpedo in the black!* *Begin jamming!* (`J`, or `jam steady` then `jam s5`). Jam it steady: in a look-through pause the seeker can reacquire. A homing seeker inside your cone is swamped, loses its lock and runs on past, so jam toward it and get off its line. That is why a ghost keeps her torpedoes quiet until the last moment. A linked torpedo's datalink is cut when a jammer's cone covers it and outshouts the launcher's link (close to the launcher, the link burns through); it then runs on its last course. A straight runner, aimed by hand, has nothing to jam.
 
 ### Look-through
 
@@ -1730,7 +1733,7 @@ Every ship runs on a reactor and a battery, makes heat, and shows up on more tha
 - **The chief engineer may mention the board.** The chief speaks in the log, when nothing is happening, and only to a captain still on Standard Running. Each subject is raised once, and at most once an hour: tanks under a quarter, or a defect the crew has found that the board can answer. A word from the chief never slows the clock, and you can ignore it.
 - `shed tubes` opens a breaker, and `restore tubes` closes it. `restore all` closes every breaker. Shedding `life` secures the scrubbers and electrolysis.
 - `priority tubes` puts a load first, `priority tubes 3` puts it third, and `priority auto` restores the list.
-- What you power is what you show. Dark sensors make the boat a little quieter and cut its EF, and tubes, pinger and guns show while they draw, even on the battery.
+- What you power is what you show. Dark sensors make the boat a little quieter and cut her EF, and tubes, pinger and guns show while they draw, even on the battery.
 
 **Buses.** Two buses carry the loads. Bus A carries the drive, tubes and weapons. Bus B carries the sensors, pinger, jammer and life support. A damaged bus carries less. A failed bus drops its loads until the crew cross-ties them to the other bus, about 30 seconds later. One bus then carries the whole boat at 60% of its rating, so the priority list decides what stays lit.
 
@@ -1738,13 +1741,13 @@ Every ship runs on a reactor and a battery, makes heat, and shows up on more tha
 
 **Battery banks.** The battery is two banks, A behind bus A and B behind bus B. They share the work. `bank a off` isolates a bank and holds its charge in reserve, at half the discharge rate. A bank that fails loses its charge, and a bank behind a dead bus can't be reached until the buses are tied.
 
-**Fuel.** The reactor and generator burn fuel, and tanks do not fill in the black. A reactor has an economical speed: it burns about twice as much per MW at full output as at idle, so a gentle burn reaches the same speed on less fuel, but takes longer. With none left, the reactor goes out and the battery is all you have. A friendly tanker or base fills your fuel and propellant together. Lie within 20 km of it, moving under 50 m/s against it, and order `refuel`. Drift off and the hoses part; `refuel stop` lets go. A tanker's cargo is finite, and a sunk tanker's fuel goes with it.
+**Fuel.** The reactor and generator burn fuel, and tanks do not fill in the black. A reactor has an economical speed: it burns about twice as much per MW at full output as at idle, so a gentle burn reaches the same speed on less fuel, but takes longer. With none left, the reactor goes out and the battery is all you have. A friendly tanker or base fills your fuel and propellant together. Lie within 20 km of it, moving under 50 m/s against it, and order `refuel`. Drift off and the hoses part; `refuel stop` lets go. A tanker's cargo is finite, and a sunk tanker's fuel goes with her.
 
-Outside the tutorials, a fight finds every ship part way through a patrol: each starts with 40% to 100% of its fuel and standard rations, drawn at launch, unless the scenario sets them.
+Outside the tutorials, a fight finds every ship part way through a patrol: each starts with 40% to 100% of her fuel and standard rations, drawn at launch, unless the scenario sets them.
 
 **Bases.** A base is huge and doesn't move. It has six sections, each with its own hull. A hit lands on one section, and twenty direct hits take a section. A lost section takes its share of the fuel store, and the rest of the base stands. Armour turns coilgun slugs. A base falls only when its last section goes.
 
-**Silent running** (`b`, or `silent`): shut the reactor down and live on the battery. The coolant pumps stop, so the hull hum drops: an attack boat goes from 110 to 102 dB, which cuts a destroyer's hearing range on it by more than half. The reactor's coils go cold too, and the boat's magnetic field falls to about a tenth, the steel hull's own: a magnetometer that felt it at 14 km must now come within about 6 to 7 km. The battery lasts about half an hour at hotel load, much less if you burn. Restarting the reactor is a rise in emissions a listener may call as a transient. `normal` puts everything back on automatic.
+**Silent running** (`b`, or `silent`): shut the reactor down and live on the battery. The coolant pumps stop, so the hull hum drops: an attack boat goes from 110 to 102 dB, which cuts a destroyer's hearing range on her by more than half. The reactor's coils go cold too, and the boat's magnetic field falls to about a tenth, the steel hull's own: a magnetometer that felt it at 14 km must now come within about 6 to 7 km. The battery lasts about half an hour at hotel load, much less if you burn. Restarting the reactor is a rise in emissions a listener may call as a transient. `normal` puts everything back on automatic.
 
 **Pushing the drive** (`push`, `push off`): the drive runs at 125% of its rating. You get a quarter more thrust for a quarter more power and propellant, and it is 3 dB louder. The battery covers what the reactor can't, and the heat follows. Each second at full throttle has a 0.4% chance that something gives, so expect about four minutes. About a third of those failures damage the drive. The rest trip its breaker, and the drive is dead for a few seconds. Either way the push ends, and you must order it again. A boat that has pushed but is coasting risks nothing. Use it to outrun a torpedo, not to save time. Veteran enemy captains push too, when they run from a torpedo.
 
@@ -1819,11 +1822,11 @@ The buses, the generator and the second battery bank take hits too: [Power, heat
 
 While a breach is open, the chief lets air in from the reserve to hold the boat at 92 kPa, just above the point where the crew starts to slip. Once every breach is patched, the chief brings her back to normal pressure. So a working crew loses only some reserve air, about a twentieth of it for one 20 cm² hole. Stand the parties down, or rig for ultra-quiet, and the hole bleeds on. One 20 cm² hole on a ghost then empties the reserve in under two hours, and after that the crew has about an hour before the air kills them. The air gauge and the COB count it down, as for bad air. The reserve fills the boat once and is refilled only at base, so a patrol that has spent it is short of air for every hit that follows. On a dark boat the escaping air also takes a little heat from the cabin. The damage report shows the breaches open and patched, and the engineering window shows the pressure and the reserve.
 
-**The damage report** (put it in a window with `v`) opens on the captain's summary: the hull, what damage control is doing and how long it will take ("On the array (AUTO): working again in about 40 s"), and what you can and can't do, by job: MOVE, POWER, HEAR, FIGHT, TALK. Press `i` for the detail: every system with a bar, its health and its state (`OK`, `DAMAGED`, `FAILED`); `◀` marks the system being repaired and `★` your priority. Damage control also reports in the log each time it starts on a system, with its estimate.
+**The damage report** (put it in a window with `v`) opens on the captain's summary: the hull, what damage control is doing and how long it will take ("On the array (AUTO): 40 s to working order"), and what you can and can't do, by job: MOVE, POWER, HEAR, FIGHT, TALK. Press `i` for the detail: every system with a bar, its health and its state (`OK`, `DAMAGED`, `FAILED`); `◀` marks the system being repaired and `★` your priority. Damage control also reports in the log each time it starts on a system, with its estimate.
 
 **The annunciator.** A damaged system lights `MASTER CAUTION`; a failed one, or the hull below 30%, lights `MASTER WARNING`. It flashes until you acknowledge it with `a`, and the dynamic DAMAGE window shows what is hurt until you do.
 
-**Screens fail too.** A window fed by a damaged system breaks up into static: the waterfall, rose, contacts and nav plot as the array fails, engineering as the reactor does. A failed system's window reads `NO SIGNAL`. The chart is paper and never fails.
+**Screens fail too.** A window fed by a damaged system shows it, the worse the damage the more. A sensor picture breaks up into static: the waterfall, rose and nav plots as the array fails, the infrared, EM and magnetic waterfalls as the other sensors do; failed, it reads `NO SIGNAL`. A digital readout fails as an old calculator does, with dead segments (`E`, `r`, `8`, `-`), and failed it reads `ERROR`: the contacts table and the chart with the array, engineering with the reactor, the survey with the other sensors, and comms with the datalink. A single gauge can also fail quietly by sticking, and a stuck gauge looks fine (see [Broken gauges](#broken-gauges)).
 
 Enemy ships take damage the same way, and their crews repair the same way.
 
@@ -1856,7 +1859,7 @@ Damage control replaces a gauge as part of the work on its system, in about four
 
 ### Quirks and wear
 
-No two hulls are quite alike. At the start every ship, yours and the enemy's, rolls its quirks from `data/quirks.ron`. These include:
+No two hulls are quite alike. At the start every ship, yours and the enemy's, rolls her quirks from `data/quirks.ron`. These include:
 
 - an array that reads a couple of degrees off;
 - a reactor that runs loud, or a sweet pump train that runs quiet;
@@ -1877,7 +1880,7 @@ A hull from the last war breaks down by age: about once an hour of running, some
 
 ## 18. How the enemy thinks
 
-Computer captains play by your rules. Each has its own sensor picture, built from what its own ship hears; none of them knows where you really are. They fly with the same controls, through crews that take the same time to answer. What differs is **doctrine**: how a captain decides what to do with what it hears. Doctrine is in `data/captains.ron`. A modder finds each captain's fields there, and where its rules live in section 5 of the developer's manual (`docs/dev-manual.md` in the source).
+Computer captains play by your rules. Each has their own sensor picture, built from what their own ship hears; none of them knows where you really are. They fly with the same controls, through crews that take the same time to answer. What differs is **doctrine**: how a captain decides what to do with what they hear. Doctrine is in `data/captains.ron`. A modder finds each captain's fields there, and where their rules live in section 5 of the developer's manual (`docs/dev-manual.md` in the source).
 
 > [!NOTE]
 > **The misconception:** that the enemy knows where you are once it is coming for you. It knows a bearing, perhaps a rough range. A destroyer charging down your bearing is following the bearing, not you.
@@ -1902,19 +1905,19 @@ stateDiagram-v2
 | **Search** | Heads for where it last heard you, by **sprint and drift**: burns, then cuts the drive to listen; looks above and below the track as well as beside it | transients as it lights its drive; pings while it drifts |
 | **Attack** | Closes at speed, pings often, fires when its solution is good enough | `COND RED`; frequent pings; `TORPEDO IN THE BLACK` |
 
-**Sprint and drift.** A ship burning its drive is half deaf, so a careful hunter alternates: sprint toward you, then drift and listen. A green captain sprints and never drifts. A seasoned one sprints and drifts by turns. A silent attack boat creeps, and drifts for long spells.
+**Sprint and drift.** A ship burning her drive is half deaf, so a careful hunter alternates: sprint toward you, then drift and listen. A green captain sprints and never drifts. A seasoned one sprints and drifts by turns. A silent attack boat creeps, and drifts for long spells.
 
-**Pings.** A captain in Search pings only while drifting, unless it sweeps the area hot: a ping sent with the drive burning comes back to a receiver deafened by its own drive's EF. In Attack it pings freely; close in, the echo is strong enough.
+**Pings.** A captain in Search pings only while drifting, unless they sweep the area hot: a ping sent with the drive burning comes back to a receiver deafened by its own drive's EF. In Attack they ping freely; close in, the echo is strong enough.
 
 ### Lying in wait
 
-Every captain knows space has an up and a down. A contact it had solved close by, or had loud and then lost, is near and quiet, and whoever moves first loses. So it comes up on a lost contact slowly, because a ship at speed coasts out of the fight, and when it is close it makes a short burn out of that contact's plane, up or down as its own coin falls, cuts the drive, puts its nose on the track and listens. A green crew waits briefly; an attack-boat captain waits longest. Only green crews ping while they wait. Hearing the contact again, it attacks; its patience run out, it searches on. It never hides from a contact it still holds, however faint: that one it fights. So the ship that came down your bearing and went quiet may be coasting cold off it, waiting for you to show yourself.
+Every captain knows space has an up and a down. A contact they had solved close by, or had loud and then lost, is near and quiet, and whoever moves first loses. So they come up on a lost contact slowly, because a ship at speed coasts out of the fight, and when they are close they make a short burn out of that contact's plane, up or down as their own coin falls, cut the drive, put the ship's nose on the track and listen. A green crew waits briefly; an attack-boat captain waits longest. Only green crews ping while they wait. Hearing the contact again, they attack; their patience run out, they search on. They never hide from a contact they still hold, however faint: that one they fight. So the ship that came down your bearing and went quiet may be coasting cold off it, waiting for you to show yourself.
 
 **When they lose you.** Having lost you, an enemy captain does not always give up. Some lie cold where they last held you, drive and reactor quiet, and wait for you to move. Some sweep the area hot, pinging as they pass back and forth across it. Some make as if to leave, their signal fading as a departing ship's would, and stay. A group may part, one ship staying while the others go. A burn they hear on more than one ship tells them where you are heading, and a warp spin-up is loud.
 
 ### After a sinking: the datum
 
-When a ship is sunk, or takes a torpedo and lives, every captain on its side nearby races to the spot, the **flaming datum**, and searches there. A green captain stops at the wreck. An escort pings all the way there, burning or not, and searches the spot when it arrives.
+When a ship is sunk, or takes a torpedo and lives, every captain on her side nearby races to the spot, the **flaming datum**, and searches there. A green captain stops at the wreck. An escort pings all the way there, burning or not, and searches the spot when she arrives.
 
 ### The counterattack
 
@@ -1936,22 +1939,22 @@ flowchart LR
 
 So after a launch, the firing point lies on a line the escort knows.
 
-**Shooting back.** A drilled captain may answer a launch at once, before she turns, with straight runners back down its bearing. Green, silent, pirate and hunter captains never answer this way.
+**Shooting back.** A drilled captain may answer a launch at once, before they turn, with straight runners back down its bearing. Green, silent, pirate and hunter captains never answer this way.
 
 ### Torpedo defence
 
-A captain who hears a torpedo first asks whether it is coming **at it**: a steady bearing and a rising signal mean a collision course. A torpedo aimed at someone else is ignored. For one coming at it:
+A captain who hears a torpedo first asks whether it is coming **at them**: a steady bearing and a rising signal mean a collision course. A torpedo aimed at someone else is ignored. For one coming at them:
 
 - **Most captains turn away and burn.** All but green ones drop a static buoy and a decoy, and jam the torpedo if they have a jammer.
 - **Counterattacking captains comb the tracks**: they turn *toward* the torpedo, the narrowest target, which is also toward you, and keep pinging.
 
 ### Escorts and convoys
 
-An **escort** captain guards the merchants near it:
+An **escort** captain guards the merchants near them:
 
-- **On station.** With nothing heard, it stays close to its convoy.
-- **Screening.** When it holds a threat, it jams it at once and moves out between the threat and the merchants, so the convoy sits inside its jamming cone from the threat's side. It is on a leash: it may go only so far from the convoy, and farther while attacking.
-- **A counterattack stretches the leash** as far as an attack does. At speed it turns for home in time to stop at its limit, not past it.
+- **On station.** With nothing heard, they stay close to their convoy.
+- **Screening.** When they hold a threat, they jam it at once and move out between the threat and the merchants, so the convoy sits inside their jamming cone from the threat's side. They are on a leash: they may go only so far from the convoy, and farther while attacking.
+- **A counterattack stretches the leash** as far as an attack does. At speed they turn for home in time to stop at their limit, not past it.
 
 **Merchants listen too.** A convoy that hears a warship or a torpedo makes an emergency turn away and runs. A freighter's ears are poor: she hears an attack boat with its reactor up only within about 4 km, but a burning one within about 440 km. When one of them goes up, the rest scatter flat out from the blast: loud, fast, and hard to catch.
 
@@ -1961,13 +1964,13 @@ In late war, convoys sail with an **escort group**: two escorts sharing every be
 
 ### Flight decks: carriers and their craft
 
-A **carrier** is the heart of a battle group: the biggest, loudest hull in the fleet, with a flight deck and a hangar of **craft**, small fast ships flown by two pilots. It can hardly fight on its own. Its craft are its eyes and its reach, and its escorts are its safety. It is the best prize a ghost can take.
+A **carrier** is the heart of a battle group: the biggest, loudest hull in the fleet, with a flight deck and a hangar of **craft**, small fast ships flown by two pilots. She can hardly fight on her own. Her craft are her eyes and her reach, and her escorts are her safety. She is the best prize a ghost can take.
 
 **Launches.** A deck launches one craft at a time, under a minute apart. The catapult and a small drive lighting off beside the hull make a loud transient, and the crew calls it: `Launch transients on S1, bearing 312°. Craft leaving a flight deck.` A launch tells you where the deck is, and that craft are coming.
 
 **Three missions.**
 
-- **Pickets** fly far out, coast on station and listen. What a picket hears goes over the group's datalink, so the destroyers have it at once. A carrier keeps a standing patrol of pickets up, and sends more once it is alerted.
+- **Pickets** fly far out, coast on station and listen. What a picket hears goes over the group's datalink, so the destroyers have it at once. A carrier keeps a standing patrol of pickets up, and sends more once she is alerted.
 - **Strikes** carry two homing torpedoes out along the carrier's track on a target, fire from stand-off range and turn for home.
 - **Screens** stay close to the carrier and shoot at torpedoes and enemy craft that come in.
 
@@ -1979,7 +1982,7 @@ A **carrier** is the heart of a battle group: the biggest, loudest hull in the f
 
 **What a craft does with what it hears.** It reports it over the group's datalink, and the destroyers come to it. A craft finds what is loud; the destroyers it calls in do the hunting.
 
-**When the deck is gone.** Sink the carrier and its craft have nowhere to land. They fight on until their fuel or their pilots give out.
+**When the deck is gone.** Sink the carrier and her craft have nowhere to land. They fight on until their fuel or their pilots give out.
 
 **In the record.** The end screen counts craft shot down (`Craft down`). Craft are not hulls: they count for neither the ships sunk nor the tonnage. The replay draws them as `⋀`, and the debrief says how many flew, how many heard you and how close the nearest came. A craft that lands, or runs out of fuel far from its deck, is nobody's kill.
 
@@ -1987,7 +1990,7 @@ A **carrier** is the heart of a battle group: the biggest, loudest hull in the f
 
 A carrier's captain fights with the deck. Her own hull is the loudest in the fleet and hears a quiet boat only a few hundred km off, so her craft are her ears and her reach. Choose a carrier in the Duel, learn the deck in the guided exercise *The Flight Deck*, and take a carrier group against a ghost in *Flight Quarters*. On the house colour, the console takes on the carrier's colours, Cold Steel, when you sail one; if you chose another theme, you keep it. `t` changes them, and your own come back afterwards.
 
-**The deck.** `deck` gives the hangar: each kind of craft, what it flies, how many are ready, and how many are being refuelled and rearmed with the time to the next. It also gives what is waiting to launch and how many are aloft. The `DECK` row in your status window says the same in short, where a torpedo boat shows its tubes.
+**The deck.** `deck` gives the hangar: each kind of craft, what it flies, how many are ready, and how many are being refuelled and rearmed with the time to the next. It also gives what is waiting to launch and how many are aloft. The `DECK` row in your status window says the same in short, where a torpedo boat shows her tubes.
 
 **Launching.** `launch picket`, `launch screen` and `launch strike s3` put craft in the launch queue. Add a number for more: `launch picket 2`. A strike flies two unless you say, and it needs a contact with a solution: its pilots are handed your track on it. The deck launches one craft every 45 seconds, from those ready that fly the mission. Every launch is loud, and anyone listening hears where the deck is.
 
@@ -2005,33 +2008,33 @@ A carrier's captain fights with the deck. Her own hull is the loudest in the fle
 
 ### Breaking off
 
-A captain badly hurt gives up the fight for good. How badly hurt depends on its crew: a green crew breaks first and a veteran one last, and nerve moves it. It turns away, stops pinging and shooting, and runs. It leaves its station, its convoy and its friends. A hunter with nothing left to fire and no mates does the same. A captain who sailed already hurt breaks only at a new wound.
+A captain badly hurt gives up the fight for good. How badly hurt depends on their crew: a green crew breaks first and a veteran one last, and nerve moves it. They turn away, stop pinging and shooting, and run. They leave their station, their convoy and their friends. A hunter with nothing left to fire and no mates does the same. A captain who sailed already hurt breaks only at a new wound.
 
 **Nerve.** A crew can also lose its nerve before its hull gives out. Every crew's nerve falls as the odds turn against it: a mate sunk nearby, its own hull hit, torpedoes heard coming, a long search that finds nothing. Quiet patrol brings it slowly back. The worst blow is the one with no explanation. A mate that blows up when nobody aboard heard a launch, a ping or a contact is a ghost at work, and it shakes a crew harder than a loss it can explain.
 
 How much a crew can take depends on who it is. Pirates break soonest, and civilian hunters next. A navy crew is very tough: it breaks on nerve only when it is also alone or badly hurt, and an unnerved crew counts itself badly hurt sooner than a steady one. A near miss doesn't do it; a real hit usually does. A green crew breaks sooner than a seasoned one, and a veteran crew later still. A crew that loses its nerve breaks off as a badly hurt one does, and it reads the same way on your instruments.
 
-You won't be told. What you have is what the crew hears: the pings stop, the bearing steadies and the contact opens. They may say it looks like a break-off, and they may be wrong. When a contact turns away and keeps opening after a blast, a sinking or your own shot, they may say it has lost its nerve. They read only what it does. A ship that has broken off no longer counts as tracking you. Some engagements, such as the Duel, count it as finishing the fight. It is still out there, and you can still sink it.
+You won't be told. What you have is what the crew hears: the pings stop, the bearing steadies and the contact opens. They may say it looks like a break-off, and they may be wrong. When a contact turns away and keeps opening after a blast, a sinking or your own shot, they may say she has lost her nerve. They read only what she does. A ship that has broken off no longer counts as tracking you. Some engagements, such as the Duel, count it as finishing the fight. She is still out there, and you can still sink her.
 
-**Every hunter has a clock.** A pirate gives up a hunt that has found nothing, and a civilian hunter is more patient. An escort that has been off its station too long goes back to its traders, and one whose traders are all gone leaves once its search is over. A patrol is relieved after a long watch on station. Outside a Nightmare hold, every captain keeps the propellant it needs to get home: out of contact, one that has burned down to it goes home.
+**Every hunter has a clock.** A pirate gives up a hunt that has found nothing, and a civilian hunter is more patient. An escort that has been off her station too long goes back to her traders, and one whose traders are all gone leaves once her search is over. A patrol is relieved after a long watch on station. Outside a Nightmare hold, every captain keeps the propellant they need to get home: out of contact, one that has burned down to it goes home.
 
 ### Reading the escort
 
 A hunter's quality is hidden. It shows in how the hunter behaves, and the crew reports what they notice. These lines appear in the log as `SENSORS`, and in the vessel window as `READS AS`. Every one is an estimate.
 
 - **Habits.** After a few pings they call its style. A fast beat with no stopping to listen reads as a green crew. Sprint and drift reads as a drilled one. A slow beat reads as a careful one. A good crew in a hurry can look like a green one.
-- **Counting.** The crew counts the torpedoes they hear and the coilgun bursts they feel. Once they have called a class, they set that count against what the book says it carries. A hunter that has fired most of its load may be running short.
+- **Counting.** The crew counts the torpedoes they hear and the coilgun bursts they feel. Once they have called a class, they set that count against what the book says it carries. A hunter that has fired most of her load may be running short.
 - **Magazines are counted.** Every shot comes out of a real magazine. Early in the war escorts sail short. A hunter that runs dry with no friends breaks off. One with friends stays and keeps the contact for them.
 
 ### Pirates and traders
 
-**Pirates prey on traders.** A raider hunts what it hears, civilian or not, fires on a FAIR solution from too far, and runs a long way from a torpedo.
+**Pirates prey on traders.** A raider hunts what she hears, civilian or not, fires on a FAIR solution from too far, and runs a long way from a torpedo.
 
-**Traders run at the first sign of trouble.** A trader that hears a pirate or a torpedo, is pinged, hears a feared drive light up nearby, is hit, or hears that a mate was hit or sunk turns away and burns. She burns hard for a while, then coasts on. A civilian trader with a jammer jams the pirate it is fleeing, at the low setting civilian sets allow, pausing now and then to listen (look-through). A wartime merchant sails dark and jams only a torpedo coming at it, steadily. See [Electronic warfare](#14-electronic-warfare-jamming-and-eccm).
+**Traders run at the first sign of trouble.** A trader that hears a pirate or a torpedo, is pinged, hears a feared drive light up nearby, is hit, or hears that a mate was hit or sunk turns away and burns. She burns hard for a while, then coasts on. A civilian trader with a jammer jams the pirate she is fleeing, at the low setting civilian sets allow, pausing now and then to listen (look-through). A wartime merchant sails dark and jams only a torpedo coming at her, steadily. See [Electronic warfare](#14-electronic-warfare-jamming-and-eccm).
 
 ### Crews
 
-Every ship's crew takes time to answer: about 3 seconds at the helm and 4 in the engine room for an average navy crew. Merchant crews take longer (your own civilian hull is the exception: its autopilot answers at once), and pirates a little longer than the navy; a civilian hunter's hand-picked crew is a little quicker than the navy's. A green captain's crew is as slow as a merchant's; a seasoned, escort or silent captain's is quicker. **A slow crew turns late**, and overshoots.
+Every ship's crew takes time to answer: about 3 seconds at the helm and 4 in the engine room for an average navy crew. Merchant crews take longer (your own civilian hull is the exception: her autopilot answers at once), and pirates a little longer than the navy; a civilian hunter's hand-picked crew is a little quicker than the navy's. A green captain's crew is as slow as a merchant's; a seasoned, escort or silent captain's is quicker. **A slow crew turns late**, and overshoots.
 
 ### Captains at a glance
 
@@ -2039,7 +2042,7 @@ Every ship's crew takes time to answer: about 3 seconds at the helm and 4 in the
 |---|---|---|---|---|---|
 | green | early-war escorts, raw crews | charges your bearing, pings constantly, never drifts | on a FAIR solution | no: goes to the wreck | barely, and keeps pinging |
 | seasoned | the navy's regulars | sprint and drift, plans an intercept | on a GOOD solution; jams what it attacks | yes | yes |
-| escort | convoy escorts under doctrine | screens its convoy, jams any threat at once | as seasoned | yes, on a long leash | yes, on its leash |
+| escort | convoy escorts under doctrine | screens her convoy, jams any threat at once | as seasoned | yes, on a long leash | yes, on her leash |
 | silent | enemy attack boats | creeps, never pings, long drifts; goes for traders first, and keeps well off warships | on a GOOD solution from far off, or FAIR closer in | no | the longest of all |
 | pirate | raiders | hunts anything it hears | on a FAIR solution, from too far | no | briefly |
 | hunter | civilian hunters | patient, quiet, orders and manoeuvres | on a GOOD solution | no | yes |
@@ -2071,7 +2074,7 @@ A sheet leans on the captain's template; it never changes what the captain is fo
 
 Now and then you will meet a really good one. Late in the war, the good ones are the rule.
 
-**Reading a captain afterwards.** Once the outcome is decided, open the replay (`r`). WHO YOU FOUGHT lists every computer-flown ship on the other side, with its sheet, and a merchant skipper as one line; WITH YOU lists your own side's the same way. A captain the scenario fixes, the same in every play, is listed as a standard captain. It was a good fight, or a bad one, and now you know who it was with. A skipper's sheet is only who they were: it changes nothing a merchant does.
+**Reading a captain afterwards.** Once the outcome is decided, open the replay (`r`). WHO YOU FOUGHT lists every computer-flown ship on the other side, with her sheet, and a merchant skipper as one line; WITH YOU lists your own side's the same way. A captain the scenario fixes, the same in every play, is listed as a standard captain. It was a good fight, or a bad one, and now you know who it was with. A skipper's sheet is only who they were: it changes nothing a merchant does.
 
 ### Difficulty
 
@@ -2094,7 +2097,7 @@ This reaches the enemy's navy only. Pirates and civilian hunters come at Veteran
 - **Sharp of ear.** Arrays 6 dB finer, and merchants share the ears.
 - **On their best day.** No equipment quirks, no wear, a rested crew and no dud torpedoes.
 - **Steady.** Every blow to a crew's nerve counts a fifth as much: a loss, a wound, a torpedo heard, a long search that finds nothing. A lone hunter keeps up a fruitless search long after any other captain would have given up.
-- **Hunting you to exhaustion.** No enemy warship gives up of its own accord; a crew's nerve is what ends a hunt. Having lost you, it holds the area of your last fix, the group spread in lanes through it, and waits for your battery and your air. A launch heard pulls them off to counterattack. An escort with merchants to guard keeps its leash.
+- **Hunting you to exhaustion.** No enemy warship gives up of her own accord; a crew's nerve is what ends a hunt. Having lost you, she holds the area of your last fix, the group spread in lanes through it, and waits for your battery and your air. A launch heard pulls them off to counterattack. An escort with merchants to guard keeps her leash.
 
 **Unfair, not hopeless.** Nightmare is built to be unfair, and it is not built to be hopeless. A hold is only as good as the fix it rests on, and the way out of one is yours to find.
 
@@ -2130,19 +2133,19 @@ A game of patience. Run silent, run dark. Every system here pays the captain who
 
 ### Theirs
 
-**The destroyer.** The navy's hunter of ghosts: fast (1.2 g), nimble, two tubes, and coilguns to 60 km. It hunts by sprint and drift: it burns towards you, then cuts the drive to listen. It hears a drifting ghost at over 200 km, and its ping finds one within about 150 km. It comes down your bearing when it hears you, and may step out of your plane and wait when it loses you close in. After you fire, a seasoned or escort captain sweeps out along the launch bearing, pinging as it drifts, and a drilled one may fire straight runners straight back down it.
+**The destroyer.** The navy's hunter of ghosts: fast (1.2 g), nimble, two tubes, and coilguns to 60 km. She hunts by sprint and drift: she burns towards you, then cuts the drive to listen. She hears a drifting ghost at over 200 km, and her ping finds one within about 150 km. She comes down your bearing when she hears you, and may step out of your plane and wait when she loses you close in. After you fire, a seasoned or escort captain sweeps out along the launch bearing, pinging as they drift, and a drilled one may fire straight runners straight back down it.
 
 **Hunting groups.** Warships that hunt together share every bearing over a datalink. Two of them hearing you is a cross-fix: they have your range at once, with no leg change. A group staggers its sprints, so one ship is always listening, and only its lead pings while the others listen in silence. If it loses you, the ships spread out and search their own lanes. The ship with the strongest active array is the group's **flagship** and does all the pinging; a cruiser always takes that job. Group-mates know where each other are over the datalink, so they are never contacts: your own group shows on the nav plot and the chart as `▲` with each ship's name. A group shares what each ship hears, so a faint blip that one ship would doubt, a group hearing it from several ships believes.
 
 **Transmissions.** Every bearing a group shares is a transmission. A group that was quiet and is suddenly loud on EM has found something, perhaps you. A jammer is a confession: inside its cone it is the loudest thing in the sky, on its true bearing, and it floods its own ship's array along that cone.
 
-**Captains differ.** A green captain charges, pings constantly and fires on a FAIR solution; a seasoned one sprints, drifts, listens, plans an intercept, and waits for a GOOD solution before it shoots. A **silent** captain flies an attack boat as a ghost is meant to be flown: it never pings, creeps at low throttle with long drifts to listen, and shoots from far off on a GOOD solution. Same hull, different danger.
+**Captains differ.** A green captain charges, pings constantly and fires on a FAIR solution; a seasoned one sprints, drifts, listens, plans an intercept, and waits for a GOOD solution before they shoot. A **silent** captain flies an attack boat as a ghost is meant to be flown: they never ping, creep at low throttle with long drifts to listen, and shoot from far off on a GOOD solution. Same hull, different danger.
 
-**The cruiser.** The flagship of a battle group, with the finest array in the fleet (a long towed array, see [Passive array](#8-passive-array)), the loudest ping (185 dB), six tubes, coilguns to 60 km, and two beams that reach 200 km and hit hardest inside 50. It rarely misses what it holds, and it takes a whole salvo to sink. It is big and loud: it gives off 150 dB drifting, turns at under 1° a second, and is deaf in a wide arc astern (70°). Its linked torpedoes are steered by its latest solution, so while one runs the cruiser is transmitting.
+**The cruiser.** The flagship of a battle group, with the finest array in the fleet (a long towed array, see [Passive array](#8-passive-array)), the loudest ping (185 dB), six tubes, coilguns to 60 km, and two beams that reach 200 km and hit hardest inside 50. She rarely misses what she holds, and she takes a whole salvo to sink. She is big and loud: she gives off 150 dB drifting, turns at under 1° a second, and is deaf in a wide arc astern (70°). Her linked torpedoes are steered by her latest solution, so while one runs the cruiser is transmitting.
 
-**The carrier.** The biggest, loudest hull in the fleet, and the best prize a ghost can take. It has no tubes and only short-range guns (40 km), and its own array hears a quiet boat only a few hundred km off. Its craft are its eyes and its reach. Pickets fly far out and listen, strikes carry homing torpedoes, and screens stay close and shoot down what comes in. Every launch is a loud transient that tells you where the deck is. Craft have short legs: a craft ranges only within a radius of its carrier. A craft finds what is loud, and calls in the destroyers. A loud craft can draw off a homing spread; straight runners take no notice of craft. Sink the carrier and its craft have nowhere to land.
+**The carrier.** The biggest, loudest hull in the fleet, and the best prize a ghost can take. She has no tubes and only short-range guns (40 km), and her own array hears a quiet boat only a few hundred km off. Her craft are her eyes and her reach. Pickets fly far out and listen, strikes carry homing torpedoes, and screens stay close and shoot down what comes in. Every launch is a loud transient that tells you where the deck is. Craft have short legs: a craft ranges only within a radius of its carrier. A craft finds what is loud, and calls in the destroyers. A loud craft can draw off a homing spread; straight runners take no notice of craft. Sink the carrier and her craft have nowhere to land.
 
-**Escorts and convoys.** An escort stays close to its convoy, and with a threat in hand it jams it and moves between it and the merchants. Merchants that hear trouble turn their sterns to you and run flat out, and when one goes up the rest scatter. In late war two escorts sail together and share every bearing.
+**Escorts and convoys.** An escort stays close to her convoy, and with a threat in hand she jams it and moves between it and the merchants. Merchants that hear trouble turn their sterns to you and run flat out, and when one goes up the rest scatter. In late war two escorts sail together and share every bearing.
 
 ### Cover
 
@@ -2156,16 +2159,16 @@ A game of patience. Run silent, run dark. Every system here pays the captain who
 
 **When a torpedo comes.** The drive can be pushed (`push`: a quarter more thrust, 3 dB louder, and about four minutes before something gives). A decoy (`d`) along your old course draws a homing torpedo while you turn away, and a jammer breaks a seeker's lock. Nothing jams a straight runner: only moving off its line beats it. A standing order for a lure answers the first call at once.
 
-**Three dimensions.** Every display is flat and every habit is too, yours and the enemy's. A ship that has your bearing comes down it, on the plane it last saw you on. A captain that had you and lost you close in may drop out of your plane and wait. Clearing the baffles works up and down as well as round. In a cloud, nothing hears far and homing seekers are deaf. Crews call the drop a *Quirk's Standoff*: one ship hangs under the other's plane, cold and silent, and whoever speaks first loses. Naval 2 teaches it.
+**Three dimensions.** Every display is flat and every habit is too, yours and the enemy's. A ship that has your bearing comes down it, on the plane she last saw you on. A captain that had you and lost you close in may drop out of your plane and wait. Clearing the baffles works up and down as well as round. In a cloud, nothing hears far and homing seekers are deaf. Crews call the drop a *Quirk's Standoff*: one ship hangs under the other's plane, cold and silent, and whoever speaks first loses. Naval 2 teaches it.
 
-**The burn knuckle.** A hard turn under a hard burn (half your turn rate or more, at three quarters of full burn or more) leaves your plume hanging where you turned, and it fades over about two and a half minutes. The helm says so when you lay one. Infrared sees whichever is hotter, you or the knuckle, and takes it for you, so a hunter watching on infrared keeps its eye on the knuckle while a boat that cut her drive goes cold. It is neither the decoy nor going quiet, and it is paid for in fuel and in the drive's noise, which the array still hears. One knuckle a minute at most. The enemy lays them too, on purpose or not: a hunter that sprints and turns hard leaves its plume, and your infrared puts it there. Those bearings go into your track on her like any other, so a knuckle can pull your solution off until the plume fades. When infrared stands well off the array's bearing on a contact, the crew says so (`SENSORS  S1: infrared stands 18° off the array's bearing. A knuckle, maybe`).
+**The burn knuckle.** A hard turn under a hard burn (half your turn rate or more, at three quarters of full burn or more) leaves your plume hanging where you turned, and it fades over about two and a half minutes. The helm says so when you lay one. Infrared sees whichever is hotter, you or the knuckle, and takes it for you, so a hunter watching on infrared keeps her eye on the knuckle while a boat that cut her drive goes cold. It is neither the decoy nor going quiet, and it is paid for in fuel and in the drive's noise, which the array still hears. One knuckle a minute at most. The enemy lays them too, on purpose or not: a hunter that sprints and turns hard leaves her plume, and your infrared puts it there. Those bearings go into your track on her like any other, so a knuckle can pull your solution off until the plume fades. When infrared stands well off the array's bearing on a contact, the crew says so (`SENSORS  S1: infrared stands 18° off the array's bearing. A knuckle, maybe`).
 
 ## 20. Goals and scoring
 
 Every engagement has goals. Required goals decide the result; optional ones (`(optional)` on the goals line) earn credit but never fail you. The engagement is **won** when every required goal is done, and **lost** the moment one fails or your vessel is.
 
 > [!NOTE]
-> **The misconception:** that sinking the target wins. In many engagements it is only half the patrol. A patrol is what it sank *and* whether it got home.
+> **The misconception:** that sinking the target wins. In many engagements it is only half the patrol. A patrol is what she sank *and* whether she got home.
 
 | Goal | Done when | Fails when |
 |---|---|---|
@@ -2173,7 +2176,7 @@ Every engagement has goals. Required goals decide the result; optional ones (`(o
 | Hear, Solution, Ping | you hear the named ship, get a solution of that quality, or ping | — |
 | Drift | you have drifted, drive and thrusters off, that long in a row | — |
 | Sink, Sink count | the named ship is sunk, or that many enemies are | — |
-| Drive off | the named ship is sunk, or so hurt that it breaks off for good | — |
+| Drive off | the named ship is sunk, or so hurt that she breaks off for good | — |
 | Survive | you are still in one piece after that long | your vessel is lost |
 | Spare | — (kept to the end) | the named ship is sunk, by anyone |
 | **Stay undetected** | — (kept to the end) | any hostile warship **tracks** you, or a captor mine hears you and fires |
@@ -2199,7 +2202,7 @@ When an engagement is over, press `r` on the end-of-mission box. The replay show
 - **The map** is flat, but its viewpoint moves in three dimensions: `<`/`>` turn it and `{`/`}` tilt it from edge-on to overhead, as they turn and tilt the console's 3-D view (`a`/`d` and `w`/`s` do the same), `[`/`]` zoom, `o` looks straight down with north up, and `c` centres on your ship. Every ship stands on a drop line to a gridded reference plane, so height reads at any angle: the third dimension the rose and plot can only give as numbers.
 - **Lines show who hears whom:** amber from a hostile ship that heard you, red from one tracking you, faint from you to the ships you held.
 - **The timeline** runs along the foot: `Space` plays, `←`/`→` step, `+`/`-` change speed, `=` goes back to x1, and `n`/`p` jump to the next or previous key moment, marked on the timeline. The strip above it shows **detection pressure**: the taller the bar, the closer a hunter came to tracking you, and a full bar means one did.
-- **The debrief** beside the map: for each hunter, the most times it heard you in a minute against the 5 it needed to track you, when, and how far off; who heard whom first, and by how long; your closest approach to each ship; your loudest moment and why; how long you burned and drifted. Below it, every key moment: first contacts, launches, each torpedo's hit or miss distance, what each hit cost the hull and whether it sank her, sinkings and pings. The moments keep their own part of the panel, so a long fight never scrolls the captains' sheets away; when the sheets are too long to fit, `PgUp` and `PgDn` scroll them.
+- **The debrief** beside the map: for each hunter, the most times she heard you in a minute against the 5 she needed to track you, when, and how far off; who heard whom first, and by how long; your closest approach to each ship; your loudest moment and why; how long you burned and drifted. Below it, every key moment: first contacts, launches, each torpedo's hit or miss distance, what each hit cost the hull and whether it sank her, sinkings and pings. The moments keep their own part of the panel, so a long fight never scrolls the captains' sheets away; when the sheets are too long to fit, `PgUp` and `PgDn` scroll them.
 
 - **The ledger** in the debrief: what you spent, your tanks and battery at the start and the end, and `HIT`, `MISS` and `DUD` totals. One line per torpedo gives its time, tube, weapon and solution grade at launch (`GOOD`, `FAIR`, or `BRG` for a shot down a bearing), then how it ended: hit (with the share of the hull it cost, and `sunk` if it finished her), a dud, went off early, decoyed, target turned, no solution, ran wide, circled back, shot down or ran out. The score follows, part by part: goals, tonnage and escape. Last comes the peak detection pressure, with its time.
 - **The log** under the debrief: the lines the boat logged, up to the moment on the timeline, newest at the foot. Step back and you read what it said as it happened; lines from later stay hidden until the timeline reaches them. A short terminal drops the log to leave room for the debrief.
@@ -2230,7 +2233,7 @@ Every engagement at every difficulty gets a verdict as well as a result: **Defea
 
 A band doesn't change whether you won or what unlocks next. It says how well it went: sinking two destroyers and dying is not a Defeat. The verdict shows on the end-of-mission box and in the replay, and goes into your records. At Nightmare, the band is the point.
 
-**Tonnage.** The end-of-mission box and the replay also show the tons you sank and the tons there to sink: each ship's dry mass, not counting your own side or a ship you were told to spare. A ship counts as yours if your weapons sank her, or if she was lost to rock, a body or a mate's torpedo while hunting you: you led her there, and the box lists those apart (`2 wrecked chasing you`). A ship that wrecks herself on patrol is nobody's. In a career fight a wrecked hunter counts only if she had heard you in that fight: one hunting something else was not led there by you. Tons are raw, as WWII aces were ranked. The level and iron mode are shown beside them and never multiplied in, and a boat that was lost keeps what it sank.
+**Tonnage.** The end-of-mission box and the replay also show the tons you sank and the tons there to sink: each ship's dry mass, not counting your own side or a ship you were told to spare. A ship counts as yours if your weapons sank her, or if she was lost to rock, a body or a mate's torpedo while hunting you: you led her there, and the box lists those apart (`2 wrecked chasing you`). A ship that wrecks herself on patrol is nobody's. In a career fight a wrecked hunter counts only if she had heard you in that fight: one hunting something else was not led there by you. Tons are raw, as WWII aces were ranked. The level and iron mode are shown beside them and never multiplied in, and a boat that was lost keeps what she sank.
 
 **Records.** Each finished engagement is recorded: won or lost, the time, the iron mode, ships sunk, hull left, the level, the band and the tons sunk. The title screen shows each engagement's best, and your heaviest bag and running total of tons; a win in a stricter iron mode beats a faster one in a gentler mode, and at the same mode a harder level beats an easier one. See [Title screen](#title-screen).
 
@@ -2272,9 +2275,9 @@ The **boat** setting on the title screen (`b`) puts you in a different hull wher
 | **Heavy hull** | Armoured, and the bigger heat sink takes a long burn | Slower to turn and to burn, and half again as long to go cold |
 | **Leaky boat** | A nimble hull, and an old torpedo that always runs true | Everything else |
 
-**The leaky boat** is a self-set challenge: a boat from the last war in place of a modern ghost. The Mk 0 torpedo has no duds, prematures or wide runs, and the hull turns half again as fast as the standard boat. Against that it has three bow tubes and no stern tube, seven torpedoes, under half the velocity change, a louder hull, duller ears, no shield, no mines, no jammers and no ECCM. It is slow to go cold, and something breaks about every hour.
+**The leaky boat** is a self-set challenge: a boat from the last war in place of a modern ghost. The Mk 0 torpedo has no duds, prematures or wide runs, and the hull turns half again as fast as the standard boat. Against that she has three bow tubes and no stern tube, seven torpedoes, under half the velocity change, a louder hull, duller ears, no shield, no mines, no jammers and no ECCM. She is slow to go cold, and something breaks about every hour.
 
-Pick the war to suit. In the **early** war the old boat fights a matched fight: green hunters with straight runners and no jammers, and merchants that still broadcast. In the **late** war it is simply a harder boat than the one the hunters were built to catch.
+Pick the war to suit. In the **early** war the old boat fights a matched fight: green hunters with straight runners and no jammers, and merchants that still broadcast. In the **late** war she is simply a harder boat than the one the hunters were built to catch.
 
 ## 22. The career
 
@@ -2282,7 +2285,7 @@ A career is one captain, one boat and one war, fought in patrols from base. **Ne
 
 A new career opens on a letter from command, once: it welcomes you to the fleet by rank and name, names the boat you are given and her base, and says what command expects of you. It comes as a naval signal, as all of command's orders do: `FM COMGHOSTFLT` (from the Commander, Ghost Fleet), `TO` the addressee, and `BT`, the break, before the text and after it. The letter goes to you by rank and name (`TO LT AMES`); orders, recalls and diversions go to the boat by her name (`TO CORVID`). `↑`/`↓` scroll it, and `PgUp`/`PgDn` or `Space` page it, as in the manual. `Enter` takes you to the base. The war diary keeps the letter as its first entry, so you can read it again.
 
-Each patrol starts at base with orders: most often a zone to patrol and the days to keep station there (other kinds are in [Orders and the briefing](#orders-and-the-briefing)). Command sends a boat only to a zone it can reach and come back from on half a tank. A patrol of a zone keeps station as many days as the other half lasts; a watch has its own days, and a mail run keeps no station. Drift Station, a station of ours on the way to the enemy's system, refuels a boat on the way out and on the way home. It does not feed or rest the crew: only base does. Command orders places beyond it reckoning the fuel from the station. When the fuel for base runs short, `warp to base` lays the course by the station. The sector has six zones. One is the Greystone Gap, on the Ember Run where it passes nearest the enemy's star: in the last war, boats nobody heard sank a third of a convoy there in one night. A quiet zone sees less traffic than a busy one, and some patrols meet nothing at all. A patrol may meet convoys, some with escorts; lone merchants, among them stragglers, fast ships and tankers; and warships hunting alone or in groups. **Sail** fits out the boat (full tanks, the class's food, a rested crew and the standard load, drawn from the depot) and puts out into the black. After each patrol the boat goes into the yard before the next orders. The refit is paid in days, by the jobs the captain chooses there: the essentials alone take 30, and every other job adds its own (see [The yard](#the-yard)). The longer the refit, the fewer patrols the war has left. The navy names the first boat from its class's names on her first patrol. A lesser boat after a relief, or a better boat accepted, comes with her name the day the captain takes her over, and the crew screen shows it at once.
+Each patrol starts at base with orders: most often a zone to patrol and the days to keep station there (other kinds are in [Orders and the briefing](#orders-and-the-briefing)). Command sends a boat only to a zone she can reach and come back from on half a tank. A patrol of a zone keeps station as many days as the other half lasts; a watch has its own days, and a mail run keeps no station. Drift Station, a station of ours on the way to the enemy's system, refuels a boat on the way out and on the way home. It does not feed or rest the crew: only base does. Command orders places beyond it reckoning the fuel from the station. When the fuel for base runs short, `warp to base` lays the course by the station. The sector has six zones. One is the Greystone Gap, on the Ember Run where it passes nearest the enemy's star: in the last war, boats nobody heard sank a third of a convoy there in one night. A quiet zone sees less traffic than a busy one, and some patrols meet nothing at all. A patrol may meet convoys, some with escorts; lone merchants, among them stragglers, fast ships and tankers; and warships hunting alone or in groups. **Sail** fits out the boat (full tanks, the class's food, a rested crew and the standard load, drawn from the depot) and puts out into the black. After each patrol the boat goes into the yard before the next orders. The refit is paid in days, by the jobs the captain chooses there: the essentials alone take 30, and every other job adds its own (see [The yard](#the-yard)). The longer the refit, the fewer patrols the war has left. The navy names the first boat from her class's names on her first patrol. A lesser boat after a relief, or a better boat accepted, comes with her name the day the captain takes her over, and the crew screen shows it at once.
 
 ### The career's lessons
 
@@ -2294,14 +2297,14 @@ In the black the console shows the patrol chart: the sector, north up and fixed 
 
 - the bodies, each with the edge of its gravity well dashed round it;
 - the places: our base and Drift Station, the enemy's harbours, the convoy lanes, a lone trader's lane and the patrol zones;
-- our boat, its name and its course;
+- our boat, her name and her course;
 - each contact report as an estimate: `◇r1` at the reported position, inside a circle of its error. The circle grows as the report ages. A report can be stale, or wrong;
 - each wreck the boat has found, as `✕ wreck`, for three days;
 - the chart overlays the boat holds, each as a layer labelled with what it shows, who gave it and its age (see [Charts shared](#charts-shared)).
 
 Traffic nobody has reported is not drawn. Each port's name carries its range from the boat, and so does a body's or a zone's where there is room for it (`Ember Dock 0.92 AU`). Beside the chart, the patrol column lists the orders by their own place (a watch names its site, not the zone nearest it), the days kept on station or the watch time left, anyone aboard beyond the crew and the days of food they cost, the course, the warp speed set, the time in the black since she sailed (`UNDERWAY 2 days 11 hours`), the straight line to the course's end with its parts east or west, north or south, and up or down (`TO GO 0.70 AU straight: 0.62 AU east, 0.31 AU south, 3,000 km up`), the radio, the reports with their age and error, the news heard this patrol with each item's age, and the patrol log. Command sends up to two reports as the boat sails; more come by radio in the black.
 
-**Warp and the wells.** The boat crosses the chart in a warp bubble, in a straight line. A bubble cannot hold inside a gravity well. At a well's edge it drops to normal space, and the boat sails on at 2 km/s, on fuel, until it is clear of the well and goes back to warp. The edge lies farther out for a stronger body: a star's well is wide, a moon's small. A base, a station or a harbour inside a well is reached in normal space from the edge. Well edges are where traffic is pulled out of warp, so they are where most fights are found.
+**Warp and the wells.** The boat crosses the chart in a warp bubble, in a straight line. A bubble cannot hold inside a gravity well. At a well's edge it drops to normal space, and the boat sails on at 2 km/s, on fuel, until she is clear of the well and goes back to warp. The edge lies farther out for a stronger body: a star's well is wide, a moon's small. A base, a station or a harbour inside a well is reached in normal space from the edge. Well edges are where traffic is pulled out of warp, so they are where most fights are found.
 
 **The three clocks.** The strip under the chart shows them. None is restored in the black, except fuel at Drift Station; the base restores all three.
 
@@ -2318,9 +2321,9 @@ Traffic nobody has reported is not drawn. Each port's name carries its range fro
 | Breakdown | A system the boat has fitted fails on its own and works at 50% until damage control mends it. The log names it. |
 | Ion storm | For some hours warp runs at half the speed set, for the boat and for all traffic. Time and fuel follow the slower speed. The strip shows `ION STORM` and the hours left. |
 | Wreck | Found near the boat and marked on the chart for three days. `drop in` within reach of it builds a fight that holds the wreck. It never forces a drop. |
-| Lone trader | A single merchant, out of reach and bound for a harbour. The sensors give its bearing and nothing more. It never forces a drop by itself. |
+| Lone trader | A single merchant, out of reach and bound for a harbour. The sensors give her bearing and nothing more. She never forces a drop by herself. |
 | MAYDAY | A ship in distress, holed and adrift. Her call comes in on channel 16 in the distress form: her name, her position from the nearest body, the nature of her distress, and the persons on board. When she is within reach, the boat drops in. |
-| Unseen contact | A warship nobody saw coming. Nothing is logged. When it is within reach, the boat drops in. |
+| Unseen contact | A warship nobody saw coming. Nothing is logged. When she is within reach, the boat drops in. |
 
 **Chart time.** The war moves on the chart an hour at a step. Outside iron mode the chart opens paused. Chart time runs in every iron mode, and pausing follows the exercise's rule: never in full iron, and three pauses of 30 seconds each in limited iron. `Space` runs or stops it, and `+` and `-` choose how fast: 10 minutes, an hour, 6 hours or a day for each real second. Chart time drops to its slowest when something happens: a report, an event, a well's edge, the bingo call, reaching the zone, keeping the station time. It keeps running whatever the boat is doing, adrift included.
 
@@ -2372,7 +2375,7 @@ The captain's sheets of glass stay the captain's own: an overlay is a layer to s
 
 ### Dropping in
 
-`drop in` builds a fight where the boat is: the bodies near it, the terrain rolled for the well it is in, every group within reach, and the boat itself with its fuel, food, torpedoes, damage and wear. The fight is dated by the war's calendar. Four things drop the boat in without an order: reaching a well's edge with traffic in reach, being noticed by a hunting group in reach, a ship calling MAYDAY within reach, and an unseen contact within reach. A wreck or a lone trader never does: dropping in on them is the captain's choice. The briefing gives the place and the boat's own state, never who else is there; only the sensors can say that. A convoy or a lone trader within the array's hearing gives its bearing as it comes into hearing, and a louder ship is heard further off. Hunting groups run quiet and give none.
+`drop in` builds a fight where the boat is: the bodies near her, the terrain rolled for the well she is in, every group within reach, and the boat herself with her fuel, food, torpedoes, damage and wear. The fight is dated by the war's calendar. Four things drop the boat in without an order: reaching a well's edge with traffic in reach, being noticed by a hunting group in reach, a ship calling MAYDAY within reach, and an unseen contact within reach. A wreck or a lone trader never does: dropping in on them is the captain's choice. The briefing gives the place and the boat's own state, never who else is there; only the sensors can say that. A convoy or a lone trader within the array's hearing gives her bearing as she comes into hearing, and a louder ship is heard further off. Hunting groups run quiet and give none.
 
 The fight is played in the full tactical console, with its setups, windows and themes. A drop the captain orders, and a fight resumed from a save, start running at x1. A forced drop opens paused, outside iron mode, so the captain can read it before the clock runs. Outside iron mode `Space` pauses at any time. `setup patrol` puts the patrol chart, as it stood at the drop, in the main window. A drag moves it, as it moves the plots, and `c` brings it home to the boat with them. Focused, the arrow keys move it, as on the patrol screen (see [Controls](#3-controls)). A career fight ends in one of two ways: the boat warps out, or the boat is lost. Nothing else ends it, whoever is or is not out there. Inside a well the goals line reads "Clear the well.", because warp needs clear space. It is met once the boat is clear of the edge, by the warp's own rule, wherever she crosses it; meeting it ends nothing. From inside, the rose gives the bearing straight out and the range to the edge, the plot draws the edge as a ring, and the contacts table's `N1` is the way out: `helm n1`, then a burn that will carry her out, since the pull slows her as she climbs (from deep in, 8 km/s). Once clear, stop well clear of the edge: the pull draws a stopped boat back, and a well entered stops the spin-up. The berths in reach, ours and the enemy's, show on the rose and the plot as charted marks. A chart order given in the fight, such as `warp to`, waits for the chart, and the reply says the way back to it is `warp out`. In open space there is no goal. If the boat is lost, `q` goes back to the record. While the fight runs, `q` does not leave it: the way out is to warp out.
 
@@ -2388,11 +2391,11 @@ Every life pod carries a distress beacon. Any ship with an EM intercept receiver
 
 `Q` saves the fight as it stands and goes back to the title; Continue opens it again. In a career fight, `save` and the end box's `s` keep nothing apart: the career has its one save.
 
-Back on the chart, chart time runs at its slowest, not paused, and the fight's time has passed on the calendar. If the fight took the fuel below the line for home, the navigator calls bingo then. The boat is where the fight left it, on the course it had, or adrift on the fight's last velocity if it had none. It keeps what the fight left of it: fuel, food, torpedoes, hull and system damage, and a quarter of the fatigue the fight added. Damage control goes on mending damaged systems on the chart, slowly and one at a time: the engineer the drive, reactor and radiators, the COB the rest. A tired, green or short-handed crew mends slower. Nothing is mended past what can be done in the black, and the hull is mended only at base. Ships sunk leave the chart. A ship left under half its hull limps on alone, slowly. A group that lost a ship, or had one hit, stays alert for two days. A group that lost nothing stays quiet, even one that saw the boat. A convoy or a lone trader that was hit radios the hunting groups in its system. The call travels at the speed of light, so a group in that system hears it within minutes and answers within the hour, and a group in another system never hears it. A group that has heard sweeps the area where the attack was reported for those two days, in a widening square, and notices a boat more readily and from further off. Tonnage sunk is pending: it counts only once the boat is home, and it is lost with the boat. Losing the boat ends the career.
+Back on the chart, chart time runs at its slowest, not paused, and the fight's time has passed on the calendar. If the fight took the fuel below the line for home, the navigator calls bingo then. The boat is where the fight left her, on the course she had, or adrift on the fight's last velocity if she had none. She keeps what the fight left of her: fuel, food, torpedoes, hull and system damage, and a quarter of the fatigue the fight added. Damage control goes on mending damaged systems on the chart, slowly and one at a time: the engineer the drive, reactor and radiators, the COB the rest. A tired, green or short-handed crew mends slower. Nothing is mended past what can be done in the black, and the hull is mended only at base. Ships sunk leave the chart. A ship left under half her hull limps on alone, slowly. A group that lost a ship, or had one hit, stays alert for two days. A group that lost nothing stays quiet, even one that saw the boat. A convoy or a lone trader that was hit radios the hunting groups in her system. The call travels at the speed of light, so a group in that system hears it within minutes and answers within the hour, and a group in another system never hears it. A group that has heard sweeps the area where the attack was reported for those two days, in a widening square, and notices a boat more readily and from further off. Tonnage sunk is pending: it counts only once the boat is home, and it is lost with the boat. Losing the boat ends the career.
 
 ### Station and coming home
 
-Time on station counts while the boat is inside the zone, on the chart or in a fight begun there. Keeping station is a patrol under way, so it burns fuel at the normal-space rate. Command judges a patrol when the boat comes home. It passes when the boat reached its zone, kept station for the ordered days or left for a sound reason, and came home. Leaving the zone before the station time is kept, by `warp to base` or by any course out of it, records the sound reason the facts give at that moment, in this order: the bingo call, tubes and racks empty, damage (the hull, or any system, under half), or a worn-out crew (80% wear or more). With none of them, command fails the patrol for leaving early, and a reason that comes later, a bingo called while chasing a convoy beyond the zone, say, does not excuse it. A refuel at Drift Station spends a bingo call, as it would a reason to leave, so the station time owed is owed again; any other reason stands. On arrival at base the patrol report comes up, then the yard, then the base, with new orders once the refit is confirmed.
+Time on station counts while the boat is inside the zone, on the chart or in a fight begun there. Keeping station is a patrol under way, so it burns fuel at the normal-space rate. Command judges a patrol when the boat comes home. It passes when the boat reached her zone, kept station for the ordered days or left for a sound reason, and came home. Leaving the zone before the station time is kept, by `warp to base` or by any course out of it, records the sound reason the facts give at that moment, in this order: the bingo call, tubes and racks empty, damage (the hull, or any system, under half), or a worn-out crew (80% wear or more). With none of them, command fails the patrol for leaving early, and a reason that comes later, a bingo called while chasing a convoy beyond the zone, say, does not excuse it. A refuel at Drift Station spends a bingo call, as it would a reason to leave, so the station time owed is owed again; any other reason stands. On arrival at base the patrol report comes up, then the yard, then the base, with new orders once the refit is confirmed.
 
 **Rank.** The career's rank comes from patrols passed, time in service and standing together. Standing rises with tonnage, in proportion to what command expects for the era, and with warships sunk, and falls with each failed patrol. A relief costs a rank.
 
@@ -2631,7 +2634,7 @@ Lessons live in `data/tutorials/`, one folder per track (`civilian/`, `naval/`, 
 | Naval 4: Damage Control | `naval/07b_naval_damage_control.ron` | **Mend first what you need next.** Start hurt, with the drive failed, the array damaged and the battery meter stuck. Put the parties on the drive (`repair drive`), find the lying gauge by asking the crew (`battery`, `repair battery`, `gauges`), bring the array back, then rig for silent to stand the parties down. |
 | Naval 5: Heat and the Radiators | `naval/07c_naval_heat.ron` | **Run hot, cool down unseen.** Burn with the radiators in until the sink is 75% full, put the radiators out and watch the infrared jump (`sig`), bring them in again, and coast cold while the hull sheds the rest. Radiators are fast and seen from thousands of km; the hull is slow and nearly invisible. |
 | Naval 6: Ears and Voices | `naval/07d_naval_ears_and_voices.ron` | **The aid points; the captain flies.** Hear a merchant with her beacon on, set how much the crew says (`reports all`, `normal`, `quiet`), and shadow her: `match s1` points the nose for the matching burn, the TURN gauge and `turn status` show how hard the helm is swinging, and you burn it yourself. Then coast beside her at a steady range. |
-| Naval 7: Night and Standing Orders | `naval/07e_naval_night_orders.ron` | **The watch, by your orders.** Choose the night orders that say what wakes you (`N`, `night patrol`), ask for a call (`call me at 01:00`), and set the standing order the crew carries out before you can answer (`S`, `standing pinged silent`). Then run time fast while a destroyer pings far off: time drops to x1 at the ping, and the crew rigs for silent running by itself. The crew runs a drill; it cannot tell whether a ping found you. |
+| Naval 7: Night and Standing Orders | `naval/07e_naval_night_orders.ron` | **The watch, by your orders.** Choose the night orders that say what wakes you (`N`, `night patrol`), ask for a call (`call me at t01:00`), and set the standing order the crew carries out before you can answer (`S`, `standing pinged silent`). Then run time fast while a destroyer pings far off: time drops to x1 at the ping, and the crew rigs for silent running by itself. The crew runs a drill; it cannot tell whether a ping found you. |
 | Ghost 1: Silent Running, and Why | `ghost/09_ghost_silent_running.ron` | **The warship's choice.** A destroyer sweeps past 170 km off, listening, and your battery is low. Rig for silent running (`b`), then ultra-quiet (`ultra`), and she goes by; run normally and she finds you. Watch the price on `battery` and `air`, then bring the reactor back (`normal`) once she is far off and before the battery decides for you. |
 | Ghost 2: The Solution | `ghost/10_ghost_solution.ron` | **No shooting.** Hear a dark merchant, hold one leg for a FAIR solution, change leg with a short burn, and coast to GOOD. A solution is an estimate from bearings, never the truth: the replay's true picture shows how far off it was. |
 | Ghost 3: Straight Runners | `ghost/11_ghost_straight_runners.ron` | **The ghost's own shot.** A freighter that has not heard you: make the solution GOOD while she is far off, coast in, put the bow on her (`steer s1`) and fire a fan of three (`salvo 3 s1 straight`). A straight runner can't be jammed, but it trusts your solution completely. |
@@ -2656,17 +2659,17 @@ The Scenarios page shows each challenge's rating, from Routine through Testing, 
 | Scenario | File | What it teaches |
 |---|---|---|
 | Blind Man's Bluff | `blind_mans_bluff.ron` | **The duel in a cloud.** Two hurt cruisers inside the Shroud, each with the same poor fix on the other from the fight that drove them in. Nothing hears past a few tens of km, a ping reaches 60, seekers are deaf, and a torpedo's motor is all but silent. Choose other ships and captains as in Duel. Teaches: the third dimension as a weapon, and that the enemy has it too. |
-| Tollgate Run | `tollgate_run.ron` | **The pirate's side of Bounty.** You fly a raider against two traders escorted by a navy destroyer. The escort jams you the moment it hears you and screens between you and its charges, so the traders vanish inside its cone. Its jammer blinds the destroyer that way and tells you exactly where it is. Take a trader and get away. Teaches: jamming from the receiving end, and why a civilian array can't beat it head on. |
+| Tollgate Run | `tollgate_run.ron` | **The pirate's side of Bounty.** You fly a raider against two traders escorted by a navy destroyer. The escort jams you the moment she hears you and screens between you and her charges, so the traders vanish inside her cone. Her jammer blinds the destroyer that way and tells you exactly where she is. Take a trader and get away. Teaches: jamming from the receiving end, and why a civilian array can't beat it head on. |
 | Bounty | `bounty.ron` | **The civilian hunter's first job, and training for the war.** Escort two traders past the Tollgate Shoal, where two raiders lie in the dust, and collect the bounty on both. You fly the `civ-hunter`: civilian ears like the raiders', but a hand-picked crew, homing torpedoes, and the patience they lack. Your licensed beacon is on at the start; the raiders hear it. Pirates prey on traders, and traders run from pirates and torpedoes. Teaches: the beacon as a choice, escorting, and a homing seeker's taste for the loudest thing in its cone. |
-| Pirate Waters | `pirate_waters.ron` | **The overpowered test.** Detached from the war to scout pirate space: converted haulers lie in wait round the dust they call home, one to four of them, placed afresh each time, and the briefing never says how many. Clear the sector without ever being seen; you learn the count by listening: if any raider holds you on its array, the patrol fails. A pirate is a civilian with guns, ears included: a raider hears a drifting ghost at about 15 km and a burning one at 1,500; you hear it drifting at 500 km and burning at 7,000. They fire on half a solution from too far, and they run a long way from a torpedo. |
+| Pirate Waters | `pirate_waters.ron` | **The overpowered test.** Detached from the war to scout pirate space: converted haulers lie in wait round the dust they call home, one to four of them, placed afresh each time, and the briefing never says how many. Clear the sector without ever being seen; you learn the count by listening: if any raider holds you on her array, the patrol fails. A pirate is a civilian with guns, ears included: a raider hears a drifting ghost at about 15 km and a burning one at 1,500; you hear her drifting at 500 km and burning at 7,000. They fire on half a solution from too far, and they run a long way from a torpedo. |
 | Convoy | `convoy.ron` | **The classic.** Six merchants and one green escort cross your patrol. When a merchant goes up, the rest scatter flat out from the blast and the escort races to the spot. Merchants listen too: a convoy that hears a warship or a torpedo makes an emergency turn away and runs. You start on patrol ahead of the convoy, south of its track. The convoy's own emissions mask the escort's hearing, but only toward the convoy. You must stay undetected until you open fire; after that, the escort hunting you is the fight. Then **get clear**: go 20 minutes with no one tracking you to bring the patrol home. Three sunk is a good patrol; five is a famous one. |
 | Escorted Convoy | `convoy_escorted.ron` | **Convoy's hard version.** The same six merchants, but the lone escort is a drilled crew under escort doctrine: she jams anything she hears at once and screens between it and the convoy. The convoy vanishes inside her jamming cone. ECCM sees through it, at a cost in emissions. Her jammer blinds her that way and shows you exactly where she is. You start ahead of the convoy, as in Convoy, must stay undetected until you open fire, and must get clear afterwards. |
 | Fuel Run | `fuel_run.ron` | **Choosing your target.** One tanker, the *Severn*, in a screen of cheap hulls that are worth far less. A tanker is slow to answer a scatter. |
 | Cheap Hulls | `cheap_hulls.ron` | **Torpedo economy.** Ten war-standard freighters and thin cover, and twelve torpedoes. They carry no jammers. |
 | The Ledger | `the_ledger.ron` | **Weighing the prize against the risk.** 60,000 tons, however you make it up. The heavy hulls lead beside a drilled escort; the cheap ones straggle far astern, and all three together still leave you short. |
-| False Flag | `false_flag.ron` | **Who is who.** Five transponding ships in a convoy, all reading friendly (`○`). One is a raider wearing a stolen beacon. Sink it, and spare the four honest freighters: sinking one fails the patrol. |
+| False Flag | `false_flag.ron` | **Who is who.** Five transponding ships in a convoy, all reading friendly (`○`). One is a raider wearing a stolen beacon. Sink her, and spare the four honest freighters: sinking one fails the patrol. |
 | Lame Duck | `lame_duck.ron` | **Sailing with defects.** Your boat leaves with a loud reactor, an array that drops out and a weak drive, all listed in damage control. Get home, 7,000 km off, past a destroyer picket that meets on your line. Every hard turn costs magnetism. |
-| The Atoll | `the_atoll.ron` | **The bait.** A rich tanker sits alone in orbit inside a dusty moon's well. Two destroyers wait cold in the same orbit. When the tanker goes up, everything on its side that hears the blast races to the spot (a flaming datum). Sink it, then get clear. |
+| The Atoll | `the_atoll.ron` | **The bait.** A rich tanker sits alone in orbit inside a dusty moon's well. Two destroyers wait cold in the same orbit. When the tanker goes up, everything on her side that hears the blast races to the spot (a flaming datum). Sink her, then get clear. |
 | Wolfpack | `wolfpack.ron` | **Leading a pack.** Two more ghosts wait 2,000 km behind you, cold, under radio silence. Lifting it (`datalink on`) is their signal to attack, and shares every bearing for fast cross-fixes, but the escorts' receivers hear every report. Sink both tankers. |
 | Minefield Run | `minefield_run.ron` | **Real fuzes, and a clock.** A strait sown with EF, magnetic and captor mines that read real signatures. You start stopped, with scrubbers beyond repair and barely any propellant: coast and you never arrive, go round and the air runs out. |
 | The Narrows | `the_narrows.ron` | A charted enemy minefield across the only way to the exit: acoustic, magnetic and captor mines. Teaches silent running and minefields. |
@@ -2677,7 +2680,7 @@ The Scenarios page shows each challenge's rating, from Routine through Testing, 
 | Gauntlet | `gauntlet.ron` | Sink a cruiser crossing your front with a destroyer on each bow. The group shares what it hears, and the cruiser's ears are better than yours. |
 | The Flattop | `the_flattop.ron` | **A carrier group.** The carrier *Empyrean* crosses your front with a destroyer on each bow and pickets flying far out. Sink her, then get clear. Her craft are loud and half deaf, and you will hear them long before they hear you. Teaches: launch transients, going dark under air cover, and a long stalk on a loud prize. |
 | The Jammer Screen | `the_jammer_screen.ron` | **A jammed convoy.** A convoy of four, warned that a boat is about, with two escorts who start with a rough bearing on you and jam down it from the first minute. A homing torpedo fired into their cone goes blind. |
-| Flight Quarters | `flight_quarters.ron` | **The Flattop from the other side.** You command the carrier *Aerie* with two destroyers, and a silent ghost waits somewhere ahead for the best prize in the fleet. Your hull is too loud to hear it, so your craft are your ears. Find it, and sink it or drive it off. Teaches: commanding a flight deck. |
+| Flight Quarters | `flight_quarters.ron` | **The Flattop from the other side.** You command the carrier *Aerie* with two destroyers, and a silent ghost waits somewhere ahead for the best prize in the fleet. Your hull is too loud to hear her, so your craft are your ears. Find it, and sink it or drive it off. Teaches: commanding a flight deck. |
 | Run Home | `run_home.ron` | **Start already hurt:** hull 45%, drive and array damaged, tubes wrecked, battery and propellant low. Two destroyers comb your track behind you, and pickets watch the way home, 10,000 km off. |
 | Hunter-Killer | `hunter_killer.ron` | **You have the flag:** a cruiser leading two destroyers, hunting two silent attack boats. Your destroyers share what they hear and leave the pinging to you; they hunt by their own doctrine. |
 | Raider | `raider.ron` | A lone cruiser against a convoy: two freighters and a destroyer escort. Sink the freighters. |
@@ -2708,7 +2711,7 @@ A fuel store with a dock and a beacon, parked where the fleet can find it. It do
 | 0 to 1 km/s | inf s at full throttle |
 | Propellant | 0 s of full burn: 0.0 km/s of velocity change in all |
 | Turning | up to 0.0°/s, reached in 0 s |
-| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 125.0 dB |
 | EF, full burn | 125.0 dB |
 | Target strength | 30 dB (how well its hull returns a ping) |
@@ -2725,7 +2728,7 @@ A fuel store with a dock and a beacon, parked where the fleet can find it. It do
 
 ### Freighter, bulk (`civ-freighter`)
 
-A big, slow merchant hull carrying the cargo the war is really about. It has no weapons and poor ears, and it is loud enough to be heard across a sector. Its one defence is to turn directly away from danger and run flat out, which spoils a torpedo shot more often than you would hope.
+A big, slow merchant hull carrying the cargo the war is really about. She has no weapons and poor ears, and she is loud enough to be heard across a sector. Her one defence is to turn directly away from danger and run flat out, which spoils a torpedo shot more often than you would hope.
 
 | | |
 |---|---|
@@ -2733,7 +2736,7 @@ A big, slow merchant hull carrying the cargo the war is really about. It has no 
 | 0 to 1 km/s | 500 s at full throttle |
 | Propellant | 7200 s of full burn: 14.4 km/s of velocity change in all |
 | Turning | up to 0.5°/s, reached in 25 s |
-| Crew | answers the helm in 4.5 s and the engines in 6.0 s (1.5× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 4.5 s and the engines in 6.0 s (1.5× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 152.0 dB |
 | EF, full burn | 159.0 dB |
 | Target strength | 30 dB (how well its hull returns a ping) |
@@ -2759,7 +2762,7 @@ A big, slow merchant hull carrying the cargo the war is really about. It has no 
 
 ### Hauler, civilian (`civ-hauler`)
 
-A small civilian cargo ship with a small, hard-pressed crew and an autopilot that does the flying. It is easy to fly and forgiving, and it has no business in a fight. It is loud and half deaf, so anything with a warship's ears hears it long before it hears them.
+A small civilian cargo ship with a small, hard-pressed crew and an autopilot that does the flying. She is easy to fly and forgiving, and she has no business in a fight. She is loud and half deaf, so anything with a warship's ears hears her long before she hears them.
 
 | | |
 |---|---|
@@ -2767,7 +2770,7 @@ A small civilian cargo ship with a small, hard-pressed crew and an autopilot tha
 | 0 to 1 km/s | 250 s at full throttle |
 | Propellant | 3600 s of full burn: 14.4 km/s of velocity change in all |
 | Turning | up to 1.0°/s, reached in 25 s |
-| Crew | answers the helm in 4.5 s and the engines in 6.0 s (1.5× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 4.5 s and the engines in 6.0 s (1.5× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 118.0 dB |
 | EF, full burn | 140.0 dB |
 | Target strength | 20 dB (how well its hull returns a ping) |
@@ -2796,7 +2799,7 @@ A small civilian cargo ship with a small, hard-pressed crew and an autopilot tha
 
 ### Hunter, civilian (`civ-hunter`)
 
-A bounty crew's ship, built to run pirates down on the civilian scale. It is quiet for a civilian hull, its crew is hand-picked, and it is patient and hard to bluff. It is still a civilian hull: slow, thin-skinned and far below a warship's ears.
+A bounty crew's ship, built to run pirates down on the civilian scale. She is quiet for a civilian hull, her crew is hand-picked, and she is patient and hard to bluff. She is still a civilian hull: slow, thin-skinned and far below a warship's ears.
 
 | | |
 |---|---|
@@ -2804,7 +2807,7 @@ A bounty crew's ship, built to run pirates down on the civilian scale. It is qui
 | 0 to 1 km/s | 250 s at full throttle |
 | Propellant | 3600 s of full burn: 14.4 km/s of velocity change in all |
 | Turning | up to 1.0°/s, reached in 25 s |
-| Crew | answers the helm in 2.7 s and the engines in 3.6 s (0.9× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 2.7 s and the engines in 3.6 s (0.9× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 112.0 dB |
 | EF, full burn | 139.0 dB |
 | Target strength | 20 dB (how well its hull returns a ping) |
@@ -2834,7 +2837,7 @@ A bounty crew's ship, built to run pirates down on the civilian scale. It is qui
 
 ### Freighter, war standard (`civ-liberty`)
 
-A mass-built wartime freighter: a third of a bulk carrier, welded fast and sent out in numbers. It is slow, has no jammer and carries a green crew, so it is the easiest tonnage in a convoy, and there are always more of them.
+A mass-built wartime freighter: a third of a bulk carrier, welded fast and sent out in numbers. She is slow, has no jammer and carries a green crew, so she is the easiest tonnage in a convoy, and there are always more of them.
 
 | | |
 |---|---|
@@ -2842,7 +2845,7 @@ A mass-built wartime freighter: a third of a bulk carrier, welded fast and sent 
 | 0 to 1 km/s | 667 s at full throttle |
 | Propellant | 7200 s of full burn: 10.8 km/s of velocity change in all |
 | Turning | up to 0.5°/s, reached in 25 s |
-| Crew | answers the helm in 5.1 s and the engines in 6.8 s (1.7× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 5.1 s and the engines in 6.8 s (1.7× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 149.0 dB |
 | EF, full burn | 156.0 dB |
 | Target strength | 26 dB (how well its hull returns a ping) |
@@ -2868,7 +2871,7 @@ A mass-built wartime freighter: a third of a bulk carrier, welded fast and sent 
 
 ### Liner, fast (`civ-liner`)
 
-A big, fast passenger hull with a drive built for speed. It runs to a timetable with troops, passengers and urgent cargo, and it sails alone, because nothing in the lanes can keep up with it. The speed costs fuel and noise: its drive is heard from far off, but a boat in the wrong place when it passes never catches it.
+A big, fast passenger hull with a drive built for speed. She runs to a timetable with troops, passengers and urgent cargo, and she sails alone, because nothing in the lanes can keep up with her. The speed costs fuel and noise: her drive is heard from far off, but a boat in the wrong place when she passes never catches her.
 
 | | |
 |---|---|
@@ -2876,7 +2879,7 @@ A big, fast passenger hull with a drive built for speed. It runs to a timetable 
 | 0 to 1 km/s | 333 s at full throttle |
 | Propellant | 7200 s of full burn: 21.6 km/s of velocity change in all |
 | Turning | up to 0.6°/s, reached in 20 s |
-| Crew | answers the helm in 4.5 s and the engines in 6.0 s (1.5× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 4.5 s and the engines in 6.0 s (1.5× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 146.0 dB |
 | EF, full burn | 163.1 dB |
 | Target strength | 28 dB (how well its hull returns a ping) |
@@ -2910,7 +2913,7 @@ An escape pod or lifeboat, a hull a few metres long that a crew takes to when th
 | 0 to 1 km/s | inf s at full throttle |
 | Propellant | 0 s of full burn: 0.0 km/s of velocity change in all |
 | Turning | up to 0.0°/s, reached in 0 s |
-| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 100.0 dB |
 | EF, full burn | 100.0 dB |
 | Target strength | 5 dB (how well its hull returns a ping) |
@@ -2928,7 +2931,7 @@ An escape pod or lifeboat, a hull a few metres long that a crew takes to when th
 
 ### Tanker, fleet (`civ-tanker`)
 
-A vast hull full of propellant, the fuel the whole war burns. It is the heaviest merchant in the black and the slowest to turn, and it is worth a convoy's worth of tonnage to anyone who can reach it. Escorts put it in the middle for that reason.
+A vast hull full of propellant, the fuel the whole war burns. She is the heaviest merchant in the black and the slowest to turn, and she is worth a convoy's worth of tonnage to anyone who can reach her. Escorts put her in the middle for that reason.
 
 | | |
 |---|---|
@@ -2936,7 +2939,7 @@ A vast hull full of propellant, the fuel the whole war burns. It is the heaviest
 | 0 to 1 km/s | 1000 s at full throttle |
 | Propellant | 7200 s of full burn: 7.2 km/s of velocity change in all |
 | Turning | up to 0.3°/s, reached in 15 s |
-| Crew | answers the helm in 4.5 s and the engines in 6.0 s (1.5× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 4.5 s and the engines in 6.0 s (1.5× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 154.0 dB |
 | EF, full burn | 161.0 dB |
 | Target strength | 33 dB (how well its hull returns a ping) |
@@ -2962,7 +2965,7 @@ A vast hull full of propellant, the fuel the whole war burns. It is the heaviest
 
 ### Carrier, military (`mil-carrier`)
 
-The heart of a battle group: a huge, loud hull that carries fighters and strike craft and can hardly fight on its own. Its craft find what its escorts then hunt, and their launches give its position away. Get to it past the escorts, and its craft have nowhere left to land.
+The heart of a battle group: a huge, loud hull that carries fighters and strike craft and can hardly fight on her own. Her craft find what her escorts then hunt, and their launches give her position away. Get to her past the escorts, and her craft have nowhere left to land.
 
 | | |
 |---|---|
@@ -2970,7 +2973,7 @@ The heart of a battle group: a huge, loud hull that carries fighters and strike 
 | 0 to 1 km/s | 167 s at full throttle |
 | Propellant | 10000 s of full burn: 60.0 km/s of velocity change in all |
 | Turning | up to 0.6°/s, reached in 15 s |
-| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 153.0 dB |
 | EF, full burn | 166.2 dB |
 | Target strength | 26 dB (how well its hull returns a ping) |
@@ -3001,7 +3004,7 @@ The heart of a battle group: a huge, loud hull that carries fighters and strike 
 
 ### Cruiser, military (`mil-cruiser`)
 
-The flagship of a battle group: the best ears in the fleet, the loudest ping, six tubes, guns and beams. It rarely misses what it holds, and it takes a lot of sinking. It turns slowly and is heard a long way off, so a quiet boat can choose its moment, and its escorts are the real problem.
+The flagship of a battle group: the best ears in the fleet, the loudest ping, six tubes, guns and beams. She rarely misses what she holds, and she takes a lot of sinking. She turns slowly and is heard a long way off, so a quiet boat can choose her moment, and her escorts are the real problem.
 
 | | |
 |---|---|
@@ -3009,7 +3012,7 @@ The flagship of a battle group: the best ears in the fleet, the loudest ping, si
 | 0 to 1 km/s | 125 s at full throttle |
 | Propellant | 10000 s of full burn: 80.0 km/s of velocity change in all |
 | Turning | up to 0.8°/s, reached in 16 s |
-| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 150.0 dB |
 | EF, full burn | 164.2 dB |
 | Target strength | 22 dB (how well its hull returns a ping) |
@@ -3041,7 +3044,7 @@ The flagship of a battle group: the best ears in the fleet, the loudest ping, si
 
 ### Destroyer, military (`mil-destroyer`)
 
-The navy's hunter of ghosts: fast, loud, nimble and well armed, with torpedoes, coilguns and the patience to search by sprint and drift. Its strength is that it comes for you, and it rarely comes alone. You beat it by hearing it far off, staying out of its ping, and shooting from outside what it can hear.
+The navy's hunter of ghosts: fast, loud, nimble and well armed, with torpedoes, coilguns and the patience to search by sprint and drift. Her strength is that she comes for you, and she rarely comes alone. You beat her by hearing her far off, staying out of her ping, and shooting from outside what she can hear.
 
 | | |
 |---|---|
@@ -3049,7 +3052,7 @@ The navy's hunter of ghosts: fast, loud, nimble and well armed, with torpedoes, 
 | 0 to 1 km/s | 83 s at full throttle |
 | Propellant | 7200 s of full burn: 86.4 km/s of velocity change in all |
 | Turning | up to 2.0°/s, reached in 13 s |
-| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 148.0 dB |
 | EF, full burn | 162.2 dB |
 | Target strength | 15 dB (how well its hull returns a ping) |
@@ -3088,7 +3091,7 @@ A small, fast craft from a carrier's deck, flown by pilots who take far more g t
 | 0 to 1 km/s | 17 s at full throttle |
 | Propellant | 300 s of full burn: 18.0 km/s of velocity change in all |
 | Turning | up to 25.0°/s, reached in 2 s |
-| Crew | answers the helm in 1.5 s and the engines in 2.0 s (0.5× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 1.5 s and the engines in 2.0 s (0.5× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 126.0 dB |
 | EF, full burn | 160.0 dB |
 | Target strength | -5 dB (how well its hull returns a ping) |
@@ -3122,7 +3125,7 @@ A fighter carrying two homing torpedoes, which it fires from a range the carrier
 | 0 to 1 km/s | 20 s at full throttle |
 | Propellant | 320 s of full burn: 16.0 km/s of velocity change in all |
 | Turning | up to 22.0°/s, reached in 2 s |
-| Crew | answers the helm in 1.5 s and the engines in 2.0 s (0.5× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 1.5 s and the engines in 2.0 s (0.5× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 127.0 dB |
 | EF, full burn | 160.0 dB |
 | Target strength | -3 dB (how well its hull returns a ping) |
@@ -3148,7 +3151,7 @@ A fighter carrying two homing torpedoes, which it fires from a range the carrier
 
 ### Attack boat, military (`mil-ghost`)
 
-The ghost, a submarine in space: small, cold and very quiet, with sharp ears, four tubes and a thin hull. It fires first, from a solution nobody heard it build, and it decides whether there is a fight at all. Once found it is fragile, and a boat that is heard and then pinged has very little left but to run.
+The ghost, a submarine in space: small, cold and very quiet, with sharp ears, four tubes and a thin hull. She fires first, from a solution nobody heard her build, and she decides whether there is a fight at all. Once found she is fragile, and a boat that is heard and then pinged has very little left but to run.
 
 | | |
 |---|---|
@@ -3156,7 +3159,7 @@ The ghost, a submarine in space: small, cold and very quiet, with sharp ears, fo
 | 0 to 1 km/s | 125 s at full throttle |
 | Propellant | 5400 s of full burn: 43.2 km/s of velocity change in all |
 | Turning | up to 1.5°/s, reached in 15 s |
-| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 110.0 dB |
 | EF, full burn | 150.0 dB |
 | Target strength | -28 dB (how well its hull returns a ping) |
@@ -3186,7 +3189,7 @@ The ghost, a submarine in space: small, cold and very quiet, with sharp ears, fo
 
 ### Attack boat, cold hull (`mil-ghost-cold`)
 
-The attack boat rebuilt to lose heat: a lagged reactor space and a hull that sheds half as much again as the standard build. It goes cold fast, so it can shoot closer and still get away. The price is the magazine, four torpedoes fewer, and no mines.
+The attack boat rebuilt to lose heat: a lagged reactor space and a hull that sheds half as much again as the standard build. She goes cold fast, so she can shoot closer and still get away. The price is the magazine, four torpedoes fewer, and no mines.
 
 | | |
 |---|---|
@@ -3194,7 +3197,7 @@ The attack boat rebuilt to lose heat: a lagged reactor space and a hull that she
 | 0 to 1 km/s | 125 s at full throttle |
 | Propellant | 5400 s of full burn: 43.2 km/s of velocity change in all |
 | Turning | up to 1.5°/s, reached in 15 s |
-| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 110.0 dB |
 | EF, full burn | 150.0 dB |
 | Target strength | -28 dB (how well its hull returns a ping) |
@@ -3224,7 +3227,7 @@ The attack boat rebuilt to lose heat: a lagged reactor space and a hull that she
 
 ### Attack boat, heavy hull (`mil-ghost-heavy`)
 
-The attack boat with a thicker pressure hull and a bigger heat sink. It carries the standard load and takes a hit the standard build would not, so it has more room for a mistake under fire. It answers the helm slowly and sheds heat slowly, so it needs a long lead to go cold.
+The attack boat with a thicker pressure hull and a bigger heat sink. She carries the standard load and takes a hit the standard build would not, so she has more room for a mistake under fire. She answers the helm slowly and sheds heat slowly, so she needs a long lead to go cold.
 
 | | |
 |---|---|
@@ -3232,7 +3235,7 @@ The attack boat with a thicker pressure hull and a bigger heat sink. It carries 
 | 0 to 1 km/s | 143 s at full throttle |
 | Propellant | 5400 s of full burn: 37.8 km/s of velocity change in all |
 | Turning | up to 1.2°/s, reached in 15 s |
-| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 110.0 dB |
 | EF, full burn | 150.0 dB |
 | Target strength | -28 dB (how well its hull returns a ping) |
@@ -3262,7 +3265,7 @@ The attack boat with a thicker pressure hull and a bigger heat sink. It carries 
 
 ### Attack boat, last war (`mil-ghost-old`)
 
-A boat from the last war, kept in service because the yards are full: worn, short-legged and short of everything. Age left it a nimble hull and an old torpedo that always runs true, and took its stern tube, its shield and its reserves. Something aboard fails every hour or so, and the crew spend the patrol keeping it alive.
+A boat from the last war, kept in service because the yards are full: worn, short-legged and short of everything. Age left her a nimble hull and an old torpedo that always runs true, and took her stern tube, her shield and her reserves. Something aboard fails every hour or so, and the crew spend the patrol keeping her alive.
 
 | | |
 |---|---|
@@ -3270,7 +3273,7 @@ A boat from the last war, kept in service because the yards are full: worn, shor
 | 0 to 1 km/s | 200 s at full throttle |
 | Propellant | 2400 s of full burn: 12.0 km/s of velocity change in all |
 | Turning | up to 2.4°/s, reached in 13 s |
-| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 3.0 s and the engines in 4.0 s (1.0× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 114.0 dB |
 | EF, full burn | 153.0 dB |
 | Target strength | -22 dB (how well its hull returns a ping) |
@@ -3308,7 +3311,7 @@ A small craft from a carrier's deck with a crew of two, sent ahead to clear mine
 | 0 to 1 km/s | 50 s at full throttle |
 | Propellant | 600 s of full burn: 12.0 km/s of velocity change in all |
 | Turning | up to 15.0°/s, reached in 2 s |
-| Crew | answers the helm in 1.5 s and the engines in 2.0 s (0.5× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 1.5 s and the engines in 2.0 s (0.5× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 108.0 dB |
 | EF, full burn | 145.0 dB |
 | Target strength | -8 dB (how well its hull returns a ping) |
@@ -3333,7 +3336,7 @@ A small craft from a carrier's deck with a crew of two, sent ahead to clear mine
 
 ### Raider, pirate (`pir-raider`)
 
-A pirate's converted trader, a little quieter than the ships it preys on and armed to take them. It is dangerous to merchants, and it shoots too soon and from too far. Against a navy ship it is outheard and outgunned, so hear it first and let it waste its torpedoes.
+A pirate's converted trader, a little quieter than the ships she preys on and armed to take them. She is dangerous to merchants, and she shoots too soon and from too far. Against a navy ship she is outheard and outgunned, so hear her first and let her waste her torpedoes.
 
 | | |
 |---|---|
@@ -3341,7 +3344,7 @@ A pirate's converted trader, a little quieter than the ships it preys on and arm
 | 0 to 1 km/s | 250 s at full throttle |
 | Propellant | 3600 s of full burn: 14.4 km/s of velocity change in all |
 | Turning | up to 1.0°/s, reached in 25 s |
-| Crew | answers the helm in 3.6 s and the engines in 4.8 s (1.2× a navy crew; under the computer, its captain's crew) |
+| Crew | answers the helm in 3.6 s and the engines in 4.8 s (1.2× a navy crew; under the computer, her captain's crew) |
 | EF, drifting | 116.0 dB |
 | EF, full burn | 139.0 dB |
 | Target strength | 20 dB (how well its hull returns a ping) |
@@ -3836,7 +3839,7 @@ These apply in engagements with the physical channels on (Thermal Range, Shadow 
 | Briefing | Command's word to a boat at a port, each item dated: the orders, contact reports, war news, the mess's talk, the mail and chart overlays. |
 | BT | The break in a naval signal, between its heading and its text, and again after the text. |
 | Captor mine | A mine that listens for a ship's EF, as a passive array does, and launches a homing torpedo at what it hears. |
-| COB | Chief of the boat: the senior rating, who runs the air on AUTO and reports it. The title is a holdover from the wet navies, where a submarine's senior enlisted sailor was its chief of the boat. |
+| COB | Chief of the boat: the senior rating, who runs the air on AUTO and reports it. The title is a holdover from the wet navies, where a submarine's senior enlisted sailor was her chief of the boat. |
 | COMGHOSTFLT | Commander, Ghost Fleet: command, as a signal's heading names it. The Navy builds such names from the post, as COMSUBPAC was Commander, Submarine Force, Pacific. |
 | Course | The direction you are actually moving. |
 | Craft | A small crewed ship flown from a carrier's deck: a fighter or a strike fighter. Loud, fast and half deaf. |
@@ -3848,10 +3851,10 @@ These apply in engagements with the physical channels on (Thermal Range, Shadow 
 | Echo | The return of a ping off a hull. |
 | Elevation | Angle above (+) or below (−) the reference plane. |
 | ESM | Electronic support measures: a receiver that hears other ships' transmissions. |
-| Fast liner | A big, fast merchant that sails alone at half again a boat's standard warp, with troops, passengers and urgent cargo. Its drive is heard from far off. |
+| Fast liner | A big, fast merchant that sails alone at half again a boat's standard warp, with troops, passengers and urgent cargo. Her drive is heard from far off. |
 | Fire control | The computer that aims torpedoes and guns from your TMA solution or ping echoes. |
 | Fit | New equipment the yard fits a boat at a refit, from Captain. It stays with her, and is lost if she is paid off. |
-| Flagship | The ship in a hunting group with the strongest active array: it does the group's pinging. |
+| Flagship | The ship in a hunting group with the strongest active array: she does the group's pinging. |
 | Flaw | A weakness on a captain's sheet, such as Hothead or Timid. One captain in four has one. |
 | Coilgun | A gun that fires unguided slugs at 10 km/s, silent in flight. |
 | Grade | How good a captain and crew are: Green, Regular, Seasoned or Veteran. |
@@ -3859,7 +3862,7 @@ These apply in engagements with the physical channels on (Thermal Range, Shadow 
 | Hold | At Nightmare, a hunting group spread in lanes around your last fix, waiting for your battery and air to run out. |
 | Hull integrity | How much damage the hull can still take, 100% to 0. |
 | Hunting group | Warships that hunt together and share every bearing over a datalink. |
-| Influence mine | A mine set off by a ship's emissions (an acoustic fuze, named for the WWII original) or magnetic field (magnetic), without touching it. |
+| Influence mine | A mine set off by a ship's emissions (an acoustic fuze, named for the WWII original) or magnetic field (magnetic), without touching her. |
 | Leg change | A change of course made to let TMA find range. |
 | Light time | How late a message or a signal arrives: the time light takes to cross the gap, about 5.6 minutes over 100 million km. |
 | Magnetometer | Feels a hull's magnetic field, at very short range. |

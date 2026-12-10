@@ -23,7 +23,7 @@
 >
 > Every recruit qualifies on the Fleet Tactical Trainer before taking a boat. Time on the trainer does not count toward time in the black.
 >
-> Applications: [recruitment@ghost-boat.net](mailto:recruitment@ghost-boat.net)
+> Muster in the wardroom: [the Ghost Boat Discord](https://discord.gg/xZev6bc79A).
 >
 > By order of [RADM A. Giacalone](https://github.com/agiacalone), Commander, Ghost Fleet (COMGHOSTFLT).
 >
@@ -154,7 +154,7 @@ The trainer runs in any modern terminal, as large as the room allows. 160 column
 
 ## Report for duty
 
-Ghost Boat is in play-testing. Builds are issued for Linux, macOS and Windows: write to [recruitment@ghost-boat.net](mailto:recruitment@ghost-boat.net) and say which you sail on. [The road to 1.0](roadmap.md) shows what each release has brought and what comes next.
+Ghost Boat is in play-testing, on Linux, macOS and Windows. Come aboard [the Ghost Boat Discord](https://discord.gg/xZev6bc79A): talk tactics, share your fights, and hear first when a new release is out. [The road to 1.0](roadmap.md) shows what each release has brought and what comes next.
 
 It runs in any modern terminal of 80 columns by 24 rows or more; 160 by 45 is comfortable. A keyboard is all you need. [Accessibility](accessibility.md) says what works today for captains who play by keyboard alone, with low vision or with colour blindness, and what does not.
 

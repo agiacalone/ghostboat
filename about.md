@@ -14,7 +14,7 @@ Ghost Boat is the game I always wanted to play: the submarine war moved into spa
 
 Its companion is [Dog Watch](https://dog-watch.net), the card games the boat's crew play in the dog watches.
 
-Write to me at [command@ghost-boat.net](mailto:command@ghost-boat.net). To volunteer as a play-tester, write to [recruitment@ghost-boat.net](mailto:recruitment@ghost-boat.net).
+Write to me at [command@ghost-boat.net](mailto:command@ghost-boat.net). Captains gather on [the Ghost Boat Discord](https://discord.gg/xZev6bc79A); come and say hello.
 
 ## The signing key
 

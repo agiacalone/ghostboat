@@ -236,5 +236,31 @@ figcaption { color: var(--label); font-size: 0.9em; margin-top: 0.4em; }
 }
 .hang button:hover { border-color: var(--value); }
 
+/* The Discord banner, between Out of uniform and the flotilla notice: a
+   lit strip in the boat's own colour, one link that reads as a key. */
+.wardroom {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.5em 3ch;
+  border: 1px solid var(--own);
+  border-left-width: 6px;
+  background: color-mix(in srgb, var(--own) 7%, var(--bg));
+  padding: 0.9em 3ch;
+  margin: 2.6em 0;
+}
+.wardroom p { margin: 0; }
+.wardroom-head {
+  color: var(--own); font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  flex: 1 1 100%;
+}
+.wardroom-text { flex: 1 1 32ch; }
+.wardroom-go {
+  flex: none;
+  color: var(--bg); background: var(--own);
+  border: 1px solid var(--own);
+  padding: 0.25em 2ch;
+  font-weight: 700; text-decoration: none;
+}
+.wardroom-go:hover { color: var(--own); background: var(--bg); }
+
 /* A signal's header and its break (BT), as a message form prints them. */
 .signal { margin: 0 0 0.8em; color: var(--label); font-family: var(--mono); white-space: pre; }
